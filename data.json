@@ -2,9 +2,9 @@
  "day": "2026-11-29",
  "month": "November 2026",
  "goal": 153417,
- "sold": 97355,
- "pace": 147473,
- "today": 3076,
+ "sold": 97685,
+ "pace": 147763,
+ "today": 3406,
  "todayGoal": 8139,
  "todayLY": 2013,
  "lyDate": "2025-11-30",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2026-11-29T20:37:09.000Z",
+ "asOf": "2026-11-29T21:07:23.000Z",
  "todayPeople": [
   {
    "name": "Jim D.",
@@ -159,10 +159,11 @@
   {
    "name": "Jalyn B.",
    "team": "Range & Bar",
-   "today": 448,
+   "today": 522,
    "card": "rb",
    "got": [
     "coffee",
+    "liquor3",
     "breakfast",
     "lunch3",
     "dinner2",
@@ -171,9 +172,24 @@
    "cards": 0,
    "prog": {
     "nabev15": 12,
-    "liquor3": 2,
+    "liquor3": 3,
     "lunch3": 3,
     "dinner2": 2
+   }
+  },
+  {
+   "name": "Madison M.",
+   "team": "Pro Shop",
+   "today": 249,
+   "card": "shop",
+   "got": [
+    "gmerch",
+    "dmerch"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev10": 1,
+    "snack5": 0
    }
   },
   {
@@ -191,29 +207,28 @@
    }
   },
   {
-   "name": "Madison M.",
-   "team": "Pro Shop",
-   "today": 140,
-   "card": "shop",
-   "got": [
-    "gmerch",
-    "dmerch"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev10": 1,
-    "snack5": 0
-   }
-  },
-  {
    "name": "Campbell W.",
    "team": "Range & Bar",
-   "today": 44,
+   "today": 166,
    "card": "rb",
    "got": [],
    "cards": 0,
    "prog": {
-    "nabev15": 1,
+    "nabev15": 2,
+    "liquor3": 0,
+    "lunch3": 1,
+    "dinner2": 0
+   }
+  },
+  {
+   "name": "Chisom N.",
+   "team": "Range & Bar",
+   "today": 25,
+   "card": "rb",
+   "got": [],
+   "cards": 0,
+   "prog": {
+    "nabev15": 0,
     "liquor3": 0,
     "lunch3": 0,
     "dinner2": 0
@@ -223,10 +238,10 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 45594,
-   "today": 2372,
+   "sold": 45703,
+   "today": 2481,
    "target": 67503,
-   "pace": 64888,
+   "pace": 65016,
    "people": [
     {
      "name": "Lucia N.",
@@ -241,7 +256,7 @@
       }
      ],
      "goal": 16876,
-     "byToday": 16222,
+     "byToday": 16254,
      "full": 0,
      "card": "shop",
      "sd": 18,
@@ -260,9 +275,9 @@
     },
     {
      "name": "Madison M.",
-     "all": 12518,
-     "today": 140,
-     "week": 5854,
+     "all": 12627,
+     "today": 249,
+     "week": 5963,
      "elsewhere": [
       {
        "team": "Range & Bar",
@@ -276,7 +291,7 @@
       }
      ],
      "goal": 16876,
-     "byToday": 16222,
+     "byToday": 16254,
      "full": 0,
      "card": "shop",
      "sd": 19,
@@ -306,7 +321,7 @@
       }
      ],
      "goal": 16876,
-     "byToday": 16222,
+     "byToday": 16254,
      "full": 0,
      "card": "shop",
      "sd": 19,
@@ -335,7 +350,7 @@
       }
      ],
      "goal": 16876,
-     "byToday": 16222,
+     "byToday": 16254,
      "full": 0,
      "card": "shop",
      "sd": 12,
@@ -356,10 +371,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 48121,
-   "today": 704,
+   "sold": 48342,
+   "today": 925,
    "target": 81311,
-   "pace": 78160,
+   "pace": 78315,
    "people": [
     {
      "name": "Khrystin R.",
@@ -379,7 +394,7 @@
       }
      ],
      "goal": 10164,
-     "byToday": 9770,
+     "byToday": 9789,
      "full": 0,
      "card": "rb",
      "sd": 21,
@@ -398,9 +413,9 @@
     },
     {
      "name": "Jalyn B.",
-     "all": 8176,
-     "today": 448,
-     "week": 2299,
+     "all": 8250,
+     "today": 522,
+     "week": 2373,
      "elsewhere": [
       {
        "team": "Pickleball",
@@ -409,7 +424,7 @@
       }
      ],
      "goal": 10164,
-     "byToday": 9770,
+     "byToday": 9789,
      "full": 0,
      "card": "rb",
      "sd": 15,
@@ -428,9 +443,9 @@
     },
     {
      "name": "Campbell W.",
-     "all": 7275,
-     "today": 44,
-     "week": 1834,
+     "all": 7397,
+     "today": 166,
+     "week": 1956,
      "elsewhere": [
       {
        "team": "Pickleball",
@@ -444,7 +459,7 @@
       }
      ],
      "goal": 10164,
-     "byToday": 9770,
+     "byToday": 9789,
      "full": 0,
      "card": "rb",
      "sd": 17,
@@ -474,7 +489,7 @@
       }
      ],
      "goal": 10164,
-     "byToday": 9770,
+     "byToday": 9789,
      "full": 0,
      "card": "rb",
      "sd": 14,
@@ -489,9 +504,9 @@
     },
     {
      "name": "Chisom N.",
-     "all": 4722,
-     "today": 0,
-     "week": 784,
+     "all": 4747,
+     "today": 25,
+     "week": 809,
      "elsewhere": [
       {
        "team": "Pickleball",
@@ -500,10 +515,10 @@
       }
      ],
      "goal": 10164,
-     "byToday": 9770,
+     "byToday": 9789,
      "full": 0,
      "card": "rb",
-     "sd": 9,
+     "sd": 10,
      "cards": 0,
      "cur": [
       "coffee",
@@ -529,7 +544,7 @@
       }
      ],
      "goal": 10164,
-     "byToday": 9770,
+     "byToday": 9789,
      "full": 0,
      "card": "rb",
      "sd": 14,
@@ -552,7 +567,7 @@
      "week": 523,
      "elsewhere": [],
      "goal": 10164,
-     "byToday": 9770,
+     "byToday": 9789,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -575,7 +590,7 @@
      "week": 1029,
      "elsewhere": [],
      "goal": 10164,
-     "byToday": 9770,
+     "byToday": 9789,
      "full": 0,
      "card": "rb",
      "sd": 6,
@@ -597,7 +612,7 @@
    "sold": 3640,
    "today": 0,
    "target": 4602,
-   "pace": 4424,
+   "pace": 4433,
    "people": []
   }
  ]

@@ -2,9 +2,9 @@
  "day": "2026-12-02",
  "month": "December 2026",
  "goal": 147041,
- "sold": 1862,
- "pace": 4076,
- "today": 511,
+ "sold": 1946,
+ "pace": 4187,
+ "today": 595,
  "todayGoal": 3112,
  "todayLY": 1285,
  "lyDate": "2025-12-03",
@@ -137,12 +137,12 @@
    ]
   ]
  },
- "asOf": "2026-12-02T18:31:36.000Z",
+ "asOf": "2026-12-02T19:01:39.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
    "team": "Pro Shop",
-   "today": 336,
+   "today": 360,
    "card": "shop",
    "got": [
     "more9"
@@ -156,7 +156,7 @@
   {
    "name": "Campbell W.",
    "team": "Range & Bar",
-   "today": 117,
+   "today": 178,
    "card": "rb",
    "got": [
     "coffee",
@@ -164,10 +164,10 @@
    ],
    "cards": 0,
    "prog": {
-    "nabev15": 6,
-    "liquor3": 0,
+    "nabev15": 9,
+    "liquor3": 2,
     "lunch3": 2,
-    "dinner2": 0
+    "dinner2": 1
    }
   },
   {
@@ -202,10 +202,10 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 934,
-   "today": 336,
+   "sold": 958,
+   "today": 360,
    "target": 64698,
-   "pace": 1793,
+   "pace": 1842,
    "people": [
     {
      "name": "Madison M.",
@@ -214,7 +214,7 @@
      "week": 481,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 598,
+     "byToday": 614,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -226,12 +226,12 @@
     },
     {
      "name": "Lucia N.",
-     "all": 336,
-     "today": 336,
-     "week": 336,
+     "all": 360,
+     "today": 360,
+     "week": 360,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 598,
+     "byToday": 614,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -247,7 +247,7 @@
      "week": 118,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 598,
+     "byToday": 614,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -260,10 +260,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 928,
-   "today": 174,
+   "sold": 989,
+   "today": 235,
    "target": 77932,
-   "pace": 2160,
+   "pace": 2219,
    "people": [
     {
      "name": "Pedro O.",
@@ -272,7 +272,7 @@
      "week": 407,
      "elsewhere": [],
      "goal": 15586,
-     "byToday": 432,
+     "byToday": 444,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -288,7 +288,7 @@
      "week": 254,
      "elsewhere": [],
      "goal": 15586,
-     "byToday": 432,
+     "byToday": 444,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -300,12 +300,12 @@
     },
     {
      "name": "Campbell W.",
-     "all": 117,
-     "today": 117,
-     "week": 117,
+     "all": 178,
+     "today": 178,
+     "week": 178,
      "elsewhere": [],
      "goal": 15586,
-     "byToday": 432,
+     "byToday": 444,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -322,7 +322,7 @@
      "week": 98,
      "elsewhere": [],
      "goal": 15586,
-     "byToday": 432,
+     "byToday": 444,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -339,7 +339,7 @@
      "week": 52,
      "elsewhere": [],
      "goal": 15586,
-     "byToday": 432,
+     "byToday": 444,
      "full": 0,
      "card": "rb",
      "sd": 1,

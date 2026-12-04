@@ -2,9 +2,9 @@
  "day": "2026-12-04",
  "month": "December 2026",
  "goal": 147041,
- "sold": 6681,
- "pace": 14865,
- "today": 1111,
+ "sold": 6742,
+ "pace": 15068,
+ "today": 1172,
  "todayGoal": 5686,
  "todayLY": 1520,
  "lyDate": "2025-12-05",
@@ -137,8 +137,20 @@
    ]
   ]
  },
- "asOf": "2026-12-04T23:06:51.000Z",
+ "asOf": "2026-12-04T23:36:56.000Z",
  "todayPeople": [
+  {
+   "name": "Madison M.",
+   "team": "Pro Shop",
+   "today": 344,
+   "card": "shop",
+   "got": [],
+   "cards": 0,
+   "prog": {
+    "nabev10": 8,
+    "snack5": 0
+   }
+  },
   {
    "name": "Lucia N.",
    "team": "Pro Shop",
@@ -156,43 +168,31 @@
    }
   },
   {
-   "name": "Madison M.",
-   "team": "Pro Shop",
-   "today": 312,
-   "card": "shop",
-   "got": [],
-   "cards": 0,
-   "prog": {
-    "nabev10": 4,
-    "snack5": 0
-   }
-  },
-  {
-   "name": "Jim D.",
-   "team": "Pro Shop",
-   "today": 175,
-   "card": "shop",
-   "got": [],
-   "cards": 0,
-   "prog": {
-    "nabev10": 1,
-    "snack5": 1
-   }
-  },
-  {
    "name": "Pedro O.",
    "team": "Range & Bar",
-   "today": 157,
+   "today": 184,
    "card": "rb",
    "got": [
     "liquor3"
    ],
    "cards": 0,
    "prog": {
-    "nabev15": 2,
+    "nabev15": 3,
     "liquor3": 3,
     "lunch3": 2,
     "dinner2": 0
+   }
+  },
+  {
+   "name": "Jim D.",
+   "team": "Pro Shop",
+   "today": 177,
+   "card": "shop",
+   "got": [],
+   "cards": 0,
+   "prog": {
+    "nabev10": 1,
+    "snack5": 2
    }
   },
   {
@@ -229,10 +229,10 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 1987,
-   "today": 490,
+   "sold": 1988,
+   "today": 492,
    "target": 64698,
-   "pace": 6540,
+   "pace": 6630,
    "people": [
     {
      "name": "Lucia N.",
@@ -241,7 +241,7 @@
      "week": 830,
      "elsewhere": [],
      "goal": 16175,
-     "byToday": 1635,
+     "byToday": 1657,
      "full": 0,
      "card": "shop",
      "sd": 2,
@@ -254,18 +254,18 @@
     },
     {
      "name": "Madison M.",
-     "all": 793,
-     "today": 312,
-     "week": 793,
+     "all": 825,
+     "today": 344,
+     "week": 825,
      "elsewhere": [
       {
        "team": "Range & Bar",
-       "amt": 312,
+       "amt": 344,
        "courts": false
       }
      ],
      "goal": 16175,
-     "byToday": 1635,
+     "byToday": 1657,
      "full": 0,
      "card": "shop",
      "sd": 2,
@@ -282,7 +282,7 @@
      "week": 430,
      "elsewhere": [],
      "goal": 16175,
-     "byToday": 1635,
+     "byToday": 1657,
      "full": 0,
      "card": "shop",
      "sd": 2,
@@ -293,12 +293,12 @@
     },
     {
      "name": "Jim D.",
-     "all": 246,
-     "today": 175,
-     "week": 246,
+     "all": 248,
+     "today": 177,
+     "week": 248,
      "elsewhere": [],
      "goal": 16175,
-     "byToday": 1635,
+     "byToday": 1657,
      "full": 0,
      "card": "shop",
      "sd": 2,
@@ -311,10 +311,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 4694,
-   "today": 621,
+   "sold": 4753,
+   "today": 680,
    "target": 77932,
-   "pace": 7878,
+   "pace": 7986,
    "people": [
     {
      "name": "Jalyn B.",
@@ -323,7 +323,7 @@
      "week": 1385,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 985,
+     "byToday": 998,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -340,12 +340,12 @@
     },
     {
      "name": "Pedro O.",
-     "all": 1171,
-     "today": 157,
-     "week": 1171,
+     "all": 1198,
+     "today": 184,
+     "week": 1198,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 985,
+     "byToday": 998,
      "full": 0,
      "card": "rb",
      "sd": 3,
@@ -365,7 +365,7 @@
      "week": 597,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 985,
+     "byToday": 998,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -385,7 +385,7 @@
      "week": 402,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 985,
+     "byToday": 998,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -406,7 +406,7 @@
      "week": 356,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 985,
+     "byToday": 998,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -425,7 +425,7 @@
      "week": 304,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 985,
+     "byToday": 998,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -442,7 +442,7 @@
      "week": 147,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 985,
+     "byToday": 998,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -458,7 +458,7 @@
      "week": 20,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 985,
+     "byToday": 998,
      "full": 0,
      "card": "rb",
      "sd": 1,

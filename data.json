@@ -2,9 +2,9 @@
  "day": "2026-12-03",
  "month": "December 2026",
  "goal": 147041,
- "sold": 4329,
+ "sold": 4524,
  "pace": 10763,
- "today": 655,
+ "today": 850,
  "todayGoal": 4801,
  "todayLY": 2736,
  "lyDate": "2025-12-04",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2026-12-04T03:35:05.000Z",
+ "asOf": "2026-12-04T04:05:08.000Z",
  "todayPeople": [
   {
    "name": "Chisom N.",
@@ -155,6 +155,24 @@
     "nabev15": 6,
     "liquor3": 0,
     "lunch3": 3,
+    "dinner2": 2
+   }
+  },
+  {
+   "name": "Jalyn B.",
+   "team": "Range & Bar",
+   "today": 204,
+   "card": "rb",
+   "got": [
+    "liquor3",
+    "dinner2",
+    "apps"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 8,
+    "liquor3": 3,
+    "lunch3": 1,
     "dinner2": 2
    }
   },
@@ -228,20 +246,6 @@
    "prog": {
     "nabev15": 0,
     "liquor3": 0,
-    "lunch3": 0,
-    "dinner2": 0
-   }
-  },
-  {
-   "name": "Jalyn B.",
-   "team": "Range & Bar",
-   "today": 9,
-   "card": "rb",
-   "got": [],
-   "cards": 0,
-   "prog": {
-    "nabev15": 0,
-    "liquor3": 1,
     "lunch3": 0,
     "dinner2": 0
    }
@@ -324,8 +328,8 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 2832,
-   "today": 583,
+   "sold": 3027,
+   "today": 778,
    "target": 77932,
    "pace": 5704,
    "people": [
@@ -410,6 +414,26 @@
      ]
     },
     {
+     "name": "Jalyn B.",
+     "all": 339,
+     "today": 204,
+     "week": 339,
+     "elsewhere": [],
+     "goal": 11133,
+     "byToday": 815,
+     "full": 0,
+     "card": "rb",
+     "sd": 2,
+     "cards": 0,
+     "cur": [
+      "coffee",
+      "liquor3",
+      "breakfast",
+      "dinner2",
+      "apps"
+     ]
+    },
+    {
      "name": "Khrystin R.",
      "all": 299,
      "today": 32,
@@ -420,23 +444,6 @@
      "full": 0,
      "card": "rb",
      "sd": 3,
-     "cards": 0,
-     "cur": [
-      "coffee",
-      "breakfast"
-     ]
-    },
-    {
-     "name": "Jalyn B.",
-     "all": 144,
-     "today": 9,
-     "week": 144,
-     "elsewhere": [],
-     "goal": 11133,
-     "byToday": 815,
-     "full": 0,
-     "card": "rb",
-     "sd": 2,
      "cards": 0,
      "cur": [
       "coffee",

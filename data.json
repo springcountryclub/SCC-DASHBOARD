@@ -2,9 +2,9 @@
  "day": "2026-12-05",
  "month": "December 2026",
  "goal": 147041,
- "sold": 8749,
- "pace": 18816,
- "today": 378,
+ "sold": 8757,
+ "pace": 19103,
+ "today": 386,
  "todayGoal": 8019,
  "todayLY": 4825,
  "lyDate": "2025-12-06",
@@ -137,64 +137,31 @@
    ]
   ]
  },
- "asOf": "2026-12-05T17:08:23.000Z",
- "todayPeople": [
-  {
-   "name": "Lucia N.",
-   "team": "Pro Shop",
-   "today": 346,
-   "card": "shop",
-   "got": [
-    "bucket",
-    "more9"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev10": 1,
-    "snack5": 3
-   }
-  },
-  {
-   "name": "Manuela G.",
-   "team": "Range & Bar",
-   "today": 32,
-   "card": "rb",
-   "got": [
-    "coffee"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 0,
-    "liquor3": 0,
-    "lunch3": 0,
-    "dinner2": 0
-   }
-  }
- ],
+ "asOf": "2026-12-05T17:38:27.000Z",
+ "todayPeople": [],
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 2348,
-   "today": 346,
+   "sold": 2356,
+   "today": 354,
    "target": 64698,
-   "pace": 8279,
+   "pace": 8405,
    "people": [
     {
      "name": "Lucia N.",
-     "all": 1176,
-     "today": 346,
-     "week": 1176,
+     "all": 830,
+     "today": 0,
+     "week": 830,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 2760,
+     "byToday": 2802,
      "full": 0,
      "card": "shop",
-     "sd": 3,
+     "sd": 2,
      "cards": 0,
      "cur": [
       "lesson",
       "liquor",
-      "bucket",
       "more9"
      ]
     },
@@ -205,7 +172,7 @@
      "week": 430,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 2760,
+     "byToday": 2802,
      "full": 0,
      "card": "shop",
      "sd": 2,
@@ -221,7 +188,7 @@
      "week": 262,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 2760,
+     "byToday": 2802,
      "full": 0,
      "card": "shop",
      "sd": 2,
@@ -238,7 +205,7 @@
    "sold": 5599,
    "today": 32,
    "target": 77932,
-   "pace": 9973,
+   "pace": 10124,
    "people": [
     {
      "name": "Pedro O.",
@@ -247,7 +214,7 @@
      "week": 1722,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 1108,
+     "byToday": 1125,
      "full": 0,
      "card": "rb",
      "sd": 3,
@@ -267,7 +234,7 @@
      "week": 1385,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 1108,
+     "byToday": 1125,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -295,7 +262,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 1108,
+     "byToday": 1125,
      "full": 0,
      "card": "rb",
      "sd": 3,
@@ -323,7 +290,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 1108,
+     "byToday": 1125,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -341,7 +308,7 @@
      "week": 597,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 1108,
+     "byToday": 1125,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -361,7 +328,7 @@
      "week": 402,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 1108,
+     "byToday": 1125,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -382,7 +349,7 @@
      "week": 326,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 1108,
+     "byToday": 1125,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -394,18 +361,17 @@
     },
     {
      "name": "Manuela G.",
-     "all": 179,
-     "today": 32,
-     "week": 179,
+     "all": 147,
+     "today": 0,
+     "week": 147,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 1108,
+     "byToday": 1125,
      "full": 0,
      "card": "rb",
-     "sd": 2,
+     "sd": 1,
      "cards": 0,
      "cur": [
-      "coffee",
       "breakfast"
      ]
     },
@@ -416,7 +382,7 @@
      "week": 20,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 1108,
+     "byToday": 1125,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -430,7 +396,7 @@
    "sold": 802,
    "today": 0,
    "target": 4411,
-   "pace": 564,
+   "pace": 573,
    "people": []
   }
  ]

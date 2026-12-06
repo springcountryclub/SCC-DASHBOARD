@@ -2,9 +2,9 @@
  "day": "2026-12-06",
  "month": "December 2026",
  "goal": 147041,
- "sold": 11603,
- "pace": 25012,
- "today": 20,
+ "sold": 11825,
+ "pace": 25829,
+ "today": 241,
  "todayGoal": 7626,
  "todayLY": 5207,
  "lyDate": "2025-12-07",
@@ -137,19 +137,19 @@
    ]
   ]
  },
- "asOf": "2026-12-06T14:00:18.000Z",
+ "asOf": "2026-12-06T15:30:24.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
    "team": "Pro Shop",
-   "today": 20,
+   "today": 241,
    "card": "shop",
    "got": [
     "court"
    ],
    "cards": 0,
    "prog": {
-    "nabev10": 0,
+    "nabev10": 1,
     "snack5": 0
    }
   }
@@ -157,11 +157,37 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 2878,
-   "today": 0,
+   "sold": 3009,
+   "today": 131,
    "target": 64698,
-   "pace": 11005,
+   "pace": 11365,
    "people": [
+    {
+     "name": "Lucia N.",
+     "all": 1538,
+     "today": 241,
+     "week": 1538,
+     "elsewhere": [
+      {
+       "team": "Pickleball",
+       "amt": 110,
+       "courts": true
+      }
+     ],
+     "goal": 16175,
+     "byToday": 2841,
+     "full": 0,
+     "card": "shop",
+     "sd": 4,
+     "cards": 0,
+     "cur": [
+      "lesson",
+      "liquor",
+      "bucket",
+      "more9",
+      "court"
+     ]
+    },
     {
      "name": "Madison M.",
      "all": 1475,
@@ -175,7 +201,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 2751,
+     "byToday": 2841,
      "full": 0,
      "card": "shop",
      "sd": 3,
@@ -192,39 +218,13 @@
      ]
     },
     {
-     "name": "Lucia N.",
-     "all": 1317,
-     "today": 20,
-     "week": 1317,
-     "elsewhere": [
-      {
-       "team": "Pickleball",
-       "amt": 20,
-       "courts": true
-      }
-     ],
-     "goal": 16175,
-     "byToday": 2751,
-     "full": 0,
-     "card": "shop",
-     "sd": 4,
-     "cards": 0,
-     "cur": [
-      "lesson",
-      "liquor",
-      "bucket",
-      "more9",
-      "court"
-     ]
-    },
-    {
      "name": "Sara W.",
      "all": 430,
      "today": 0,
      "week": 430,
      "elsewhere": [],
      "goal": 16175,
-     "byToday": 2751,
+     "byToday": 2841,
      "full": 0,
      "card": "shop",
      "sd": 2,
@@ -240,7 +240,7 @@
      "week": 288,
      "elsewhere": [],
      "goal": 16175,
-     "byToday": 2751,
+     "byToday": 2841,
      "full": 0,
      "card": "shop",
      "sd": 3,
@@ -258,7 +258,7 @@
    "sold": 7904,
    "today": 0,
    "target": 77932,
-   "pace": 13257,
+   "pace": 13690,
    "people": [
     {
      "name": "Pedro O.",
@@ -267,7 +267,7 @@
      "week": 2152,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 1657,
+     "byToday": 1711,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -294,7 +294,7 @@
       }
      ],
      "goal": 9742,
-     "byToday": 1657,
+     "byToday": 1711,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -316,7 +316,7 @@
      "week": 1385,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 1657,
+     "byToday": 1711,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -338,7 +338,7 @@
      "week": 960,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 1657,
+     "byToday": 1711,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -357,7 +357,7 @@
      "week": 679,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 1657,
+     "byToday": 1711,
      "full": 0,
      "card": "rb",
      "sd": 3,
@@ -379,7 +379,7 @@
      "week": 597,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 1657,
+     "byToday": 1711,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -399,7 +399,7 @@
      "week": 569,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 1657,
+     "byToday": 1711,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -420,7 +420,7 @@
      "week": 326,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 1657,
+     "byToday": 1711,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -434,10 +434,10 @@
   },
   {
    "name": "Pickleball",
-   "sold": 822,
-   "today": 20,
+   "sold": 912,
+   "today": 110,
    "target": 4411,
-   "pace": 750,
+   "pace": 775,
    "people": []
   }
  ]

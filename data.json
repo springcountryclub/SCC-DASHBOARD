@@ -2,9 +2,9 @@
  "day": "2026-12-09",
  "month": "December 2026",
  "goal": 147041,
- "sold": 17352,
- "pace": 38258,
- "today": 102,
+ "sold": 17488,
+ "pace": 38369,
+ "today": 238,
  "todayGoal": 3112,
  "todayLY": 2257,
  "lyDate": "2025-12-10",
@@ -137,12 +137,30 @@
    ]
   ]
  },
- "asOf": "2026-12-09T18:30:27.000Z",
+ "asOf": "2026-12-09T19:00:34.000Z",
  "todayPeople": [
+  {
+   "name": "Manuela G.",
+   "team": "Range & Bar",
+   "today": 150,
+   "card": "rb",
+   "got": [
+    "coffee",
+    "breakfast",
+    "dinner2"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 5,
+    "liquor3": 0,
+    "lunch3": 0,
+    "dinner2": 2
+   }
+  },
   {
    "name": "Lucia N.",
    "team": "Pro Shop",
-   "today": 66,
+   "today": 88,
    "card": "shop",
    "got": [],
    "cards": 0,
@@ -150,32 +168,15 @@
     "nabev10": 0,
     "snack5": 1
    }
-  },
-  {
-   "name": "Manuela G.",
-   "team": "Range & Bar",
-   "today": 36,
-   "card": "rb",
-   "got": [
-    "coffee",
-    "breakfast"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 3,
-    "liquor3": 0,
-    "lunch3": 0,
-    "dinner2": 0
-   }
   }
  ],
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 4481,
-   "today": 66,
+   "sold": 4503,
+   "today": 88,
    "target": 64698,
-   "pace": 16833,
+   "pace": 16882,
    "people": [
     {
      "name": "Madison M.",
@@ -190,7 +191,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 4208,
+     "byToday": 4221,
      "full": 0,
      "card": "shop",
      "sd": 6,
@@ -208,9 +209,9 @@
     },
     {
      "name": "Lucia N.",
-     "all": 1828,
-     "today": 66,
-     "week": 66,
+     "all": 1850,
+     "today": 88,
+     "week": 88,
      "elsewhere": [
       {
        "team": "Pickleball",
@@ -224,7 +225,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 4208,
+     "byToday": 4221,
      "full": 0,
      "card": "shop",
      "sd": 5,
@@ -244,7 +245,7 @@
      "week": 472,
      "elsewhere": [],
      "goal": 16175,
-     "byToday": 4208,
+     "byToday": 4221,
      "full": 0,
      "card": "shop",
      "sd": 4,
@@ -262,7 +263,7 @@
      "week": 246,
      "elsewhere": [],
      "goal": 16175,
-     "byToday": 4208,
+     "byToday": 4221,
      "full": 0,
      "card": "shop",
      "sd": 5,
@@ -278,10 +279,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 11959,
-   "today": 36,
+   "sold": 12073,
+   "today": 150,
    "target": 77932,
-   "pace": 20277,
+   "pace": 20335,
    "people": [
     {
      "name": "Pedro O.",
@@ -290,7 +291,7 @@
      "week": 634,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2535,
+     "byToday": 2542,
      "full": 0,
      "card": "rb",
      "sd": 6,
@@ -312,7 +313,7 @@
      "week": 426,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2535,
+     "byToday": 2542,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -341,7 +342,7 @@
       }
      ],
      "goal": 9742,
-     "byToday": 2535,
+     "byToday": 2542,
      "full": 0,
      "card": "rb",
      "sd": 7,
@@ -363,7 +364,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2535,
+     "byToday": 2542,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -382,7 +383,7 @@
      "week": 44,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2535,
+     "byToday": 2542,
      "full": 0,
      "card": "rb",
      "sd": 5,
@@ -399,12 +400,12 @@
     },
     {
      "name": "Manuela G.",
-     "all": 667,
-     "today": 36,
-     "week": 98,
+     "all": 781,
+     "today": 150,
+     "week": 212,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2535,
+     "byToday": 2542,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -425,7 +426,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2535,
+     "byToday": 2542,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -445,7 +446,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2535,
+     "byToday": 2542,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -462,7 +463,7 @@
    "sold": 912,
    "today": 0,
    "target": 4411,
-   "pace": 1148,
+   "pace": 1151,
    "people": []
   }
  ]

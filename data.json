@@ -2,9 +2,9 @@
  "day": "2026-12-10",
  "month": "December 2026",
  "goal": 147041,
- "sold": 20063,
- "pace": 42388,
- "today": 602,
+ "sold": 20098,
+ "pace": 42559,
+ "today": 637,
  "todayGoal": 4801,
  "todayLY": 2575,
  "lyDate": "2025-12-11",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2026-12-10T19:32:28.000Z",
+ "asOf": "2026-12-10T20:02:34.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
@@ -169,6 +169,23 @@
     "lunch3": 0,
     "dinner2": 1
    }
+  },
+  {
+   "name": "Khrystin R.",
+   "team": "Range & Bar",
+   "today": 35,
+   "card": "rb",
+   "got": [
+    "coffee",
+    "dinner2"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 1,
+    "liquor3": 0,
+    "lunch3": 0,
+    "dinner2": 2
+   }
   }
  ],
  "teams": [
@@ -177,7 +194,7 @@
    "sold": 5412,
    "today": 465,
    "target": 64698,
-   "pace": 18651,
+   "pace": 18726,
    "people": [
     {
      "name": "Madison M.",
@@ -192,7 +209,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 4663,
+     "byToday": 4682,
      "full": 0,
      "card": "shop",
      "sd": 6,
@@ -226,7 +243,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 4663,
+     "byToday": 4682,
      "full": 0,
      "card": "shop",
      "sd": 6,
@@ -247,7 +264,7 @@
      "week": 895,
      "elsewhere": [],
      "goal": 16175,
-     "byToday": 4663,
+     "byToday": 4682,
      "full": 0,
      "card": "shop",
      "sd": 5,
@@ -266,7 +283,7 @@
      "week": 246,
      "elsewhere": [],
      "goal": 16175,
-     "byToday": 4663,
+     "byToday": 4682,
      "full": 0,
      "card": "shop",
      "sd": 5,
@@ -282,10 +299,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 13536,
-   "today": 137,
+   "sold": 13571,
+   "today": 172,
    "target": 77932,
-   "pace": 22466,
+   "pace": 22556,
    "people": [
     {
      "name": "Pedro O.",
@@ -300,7 +317,7 @@
       }
      ],
      "goal": 9742,
-     "byToday": 2808,
+     "byToday": 2820,
      "full": 0,
      "card": "rb",
      "sd": 7,
@@ -322,7 +339,7 @@
      "week": 718,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2808,
+     "byToday": 2820,
      "full": 0,
      "card": "rb",
      "sd": 5,
@@ -351,7 +368,7 @@
       }
      ],
      "goal": 9742,
-     "byToday": 2808,
+     "byToday": 2820,
      "full": 0,
      "card": "rb",
      "sd": 7,
@@ -373,7 +390,7 @@
      "week": 844,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2808,
+     "byToday": 2820,
      "full": 0,
      "card": "rb",
      "sd": 3,
@@ -396,7 +413,7 @@
      "week": 181,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2808,
+     "byToday": 2820,
      "full": 0,
      "card": "rb",
      "sd": 6,
@@ -418,7 +435,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2808,
+     "byToday": 2820,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -437,7 +454,7 @@
      "week": 212,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2808,
+     "byToday": 2820,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -453,19 +470,20 @@
     },
     {
      "name": "Khrystin R.",
-     "all": 326,
-     "today": 0,
-     "week": 0,
+     "all": 361,
+     "today": 35,
+     "week": 35,
      "elsewhere": [],
      "goal": 9742,
-     "byToday": 2808,
+     "byToday": 2820,
      "full": 0,
      "card": "rb",
-     "sd": 4,
+     "sd": 5,
      "cards": 0,
      "cur": [
       "coffee",
-      "breakfast"
+      "breakfast",
+      "dinner2"
      ]
     }
    ]
@@ -475,7 +493,7 @@
    "sold": 1116,
    "today": 0,
    "target": 4411,
-   "pace": 1272,
+   "pace": 1277,
    "people": []
   }
  ]

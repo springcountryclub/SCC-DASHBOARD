@@ -2,9 +2,9 @@
  "day": "2026-12-09",
  "month": "December 2026",
  "goal": 147041,
- "sold": 18931,
+ "sold": 19461,
  "pace": 40147,
- "today": 1681,
+ "today": 2211,
  "todayGoal": 3112,
  "todayLY": 2257,
  "lyDate": "2025-12-10",
@@ -137,8 +137,30 @@
    ]
   ]
  },
- "asOf": "2026-12-10T03:32:23.000Z",
+ "asOf": "2026-12-10T04:02:29.000Z",
  "todayPeople": [
+  {
+   "name": "Chisom N.",
+   "team": "Range & Bar",
+   "today": 844,
+   "card": "rb",
+   "got": [
+    "coffee",
+    "nabev15",
+    "liquor3",
+    "wbottle",
+    "lunch3",
+    "dinner2",
+    "apps"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 15,
+    "liquor3": 3,
+    "lunch3": 3,
+    "dinner2": 2
+   }
+  },
   {
    "name": "Sara W.",
    "team": "Pro Shop",
@@ -170,24 +192,6 @@
     "liquor3": 3,
     "lunch3": 1,
     "dinner2": 1
-   }
-  },
-  {
-   "name": "Chisom N.",
-   "team": "Range & Bar",
-   "today": 314,
-   "card": "rb",
-   "got": [
-    "coffee",
-    "liquor3",
-    "dinner2"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 10,
-    "liquor3": 3,
-    "lunch3": 1,
-    "dinner2": 2
    }
   },
   {
@@ -348,8 +352,8 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 12868,
-   "today": 945,
+   "sold": 13398,
+   "today": 1476,
    "target": 77932,
    "pace": 21278,
    "people": [
@@ -433,6 +437,29 @@
      ]
     },
     {
+     "name": "Chisom N.",
+     "all": 1442,
+     "today": 844,
+     "week": 844,
+     "elsewhere": [],
+     "goal": 9742,
+     "byToday": 2660,
+     "full": 0,
+     "card": "rb",
+     "sd": 3,
+     "cards": 0,
+     "cur": [
+      "coffee",
+      "nabev15",
+      "bucket",
+      "liquor3",
+      "wbottle",
+      "lunch3",
+      "dinner2",
+      "apps"
+     ]
+    },
+    {
      "name": "Ariana H.",
      "all": 960,
      "today": 0,
@@ -468,27 +495,6 @@
       "nabev15",
       "liquor3",
       "breakfast",
-      "lunch3",
-      "dinner2",
-      "apps"
-     ]
-    },
-    {
-     "name": "Chisom N.",
-     "all": 911,
-     "today": 314,
-     "week": 314,
-     "elsewhere": [],
-     "goal": 9742,
-     "byToday": 2660,
-     "full": 0,
-     "card": "rb",
-     "sd": 3,
-     "cards": 0,
-     "cur": [
-      "coffee",
-      "bucket",
-      "liquor3",
       "lunch3",
       "dinner2",
       "apps"

@@ -2,7 +2,7 @@
  "day": "2026-12-12",
  "month": "December 2026",
  "goal": 147041,
- "sold": 29560,
+ "sold": 33590,
  "pace": 52687,
  "today": 531,
  "todayGoal": 8019,
@@ -252,16 +252,16 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 20783,
+   "sold": 24813,
    "today": 43,
    "target": 77932,
    "pace": 27924,
    "people": [
     {
      "name": "Jalyn B.",
-     "all": 5933,
+     "all": 9963,
      "today": 0,
-     "week": 3836,
+     "week": 7866,
      "elsewhere": [],
      "goal": 8659,
      "byToday": 3103,

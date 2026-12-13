@@ -2,9 +2,9 @@
  "day": "2026-12-13",
  "month": "December 2026",
  "goal": 147041,
- "sold": 41515,
- "pace": 63102,
- "today": 2164,
+ "sold": 41573,
+ "pace": 63556,
+ "today": 2221,
  "todayGoal": 7626,
  "todayLY": 2366,
  "lyDate": "2025-12-14",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2026-12-13T21:10:01.000Z",
+ "asOf": "2026-12-13T22:00:10.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
@@ -199,7 +199,7 @@
   {
    "name": "Jim D.",
    "team": "Pro Shop",
-   "today": 92,
+   "today": 120,
    "card": "shop",
    "got": [
     "more9"
@@ -208,6 +208,20 @@
    "prog": {
     "nabev10": 2,
     "snack5": 0
+   }
+  },
+  {
+   "name": "Chisom N.",
+   "team": "Range & Bar",
+   "today": 30,
+   "card": "rb",
+   "got": [],
+   "cards": 0,
+   "prog": {
+    "nabev15": 2,
+    "liquor3": 0,
+    "lunch3": 0,
+    "dinner2": 0
    }
   },
   {
@@ -228,10 +242,10 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 9407,
-   "today": 935,
+   "sold": 9435,
+   "today": 963,
    "target": 64698,
-   "pace": 27765,
+   "pace": 27964,
    "people": [
     {
      "name": "Lucia N.",
@@ -251,7 +265,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 9255,
+     "byToday": 9322,
      "full": 0,
      "card": "shop",
      "sd": 9,
@@ -274,7 +288,7 @@
      "week": 895,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 9255,
+     "byToday": 9322,
      "full": 0,
      "card": "shop",
      "sd": 5,
@@ -288,12 +302,12 @@
     },
     {
      "name": "Jim D.",
-     "all": 1268,
-     "today": 92,
-     "week": 890,
+     "all": 1296,
+     "today": 120,
+     "week": 917,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 9255,
+     "byToday": 9322,
      "full": 0,
      "card": "shop",
      "sd": 8,
@@ -309,10 +323,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 30749,
-   "today": 1130,
+   "sold": 30779,
+   "today": 1160,
    "target": 77932,
-   "pace": 33444,
+   "pace": 33685,
    "people": [
     {
      "name": "Jalyn B.",
@@ -321,7 +335,7 @@
      "week": 7890,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 3716,
+     "byToday": 3743,
      "full": 0,
      "card": "rb",
      "sd": 7,
@@ -344,7 +358,7 @@
      "week": 6533,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 3716,
+     "byToday": 3743,
      "full": 0,
      "card": "rb",
      "sd": 8,
@@ -372,7 +386,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 3716,
+     "byToday": 3743,
      "full": 0,
      "card": "rb",
      "sd": 10,
@@ -405,7 +419,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 3716,
+     "byToday": 3743,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -433,7 +447,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 3716,
+     "byToday": 3743,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -451,15 +465,15 @@
     },
     {
      "name": "Chisom N.",
-     "all": 2073,
-     "today": 0,
-     "week": 1475,
+     "all": 2103,
+     "today": 30,
+     "week": 1505,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 3716,
+     "byToday": 3743,
      "full": 0,
      "card": "rb",
-     "sd": 5,
+     "sd": 6,
      "cards": 0,
      "cur": [
       "coffee",
@@ -479,7 +493,7 @@
      "week": 834,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 3716,
+     "byToday": 3743,
      "full": 0,
      "card": "rb",
      "sd": 6,
@@ -500,7 +514,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 3716,
+     "byToday": 3743,
      "full": 0,
      "card": "rb",
      "sd": 2,
@@ -519,7 +533,7 @@
      "week": 534,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 3716,
+     "byToday": 3743,
      "full": 0,
      "card": "rb",
      "sd": 7,
@@ -539,7 +553,7 @@
    "sold": 1360,
    "today": 98,
    "target": 4411,
-   "pace": 1893,
+   "pace": 1907,
    "people": []
   }
  ]

@@ -2,9 +2,9 @@
  "day": "2026-12-15",
  "month": "December 2026",
  "goal": 147041,
- "sold": 43938,
- "pace": 69908,
- "today": 313,
+ "sold": 43975,
+ "pace": 70013,
+ "today": 350,
  "todayGoal": 2849,
  "todayLY": 1635,
  "lyDate": "2025-12-16",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2026-12-15T20:33:52.000Z",
+ "asOf": "2026-12-15T21:04:06.000Z",
  "todayPeople": [
   {
    "name": "Sara W.",
@@ -169,15 +169,29 @@
     "lunch3": 0,
     "dinner2": 0
    }
+  },
+  {
+   "name": "Madison M.",
+   "team": "Range & Bar",
+   "today": 37,
+   "card": "rb",
+   "got": [],
+   "cards": 0,
+   "prog": {
+    "nabev15": 0,
+    "liquor3": 0,
+    "lunch3": 0,
+    "dinner2": 0
+   }
   }
  ],
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 10693,
-   "today": 240,
+   "sold": 10730,
+   "today": 277,
    "target": 64698,
-   "pace": 30760,
+   "pace": 30806,
    "people": [
     {
      "name": "Lucia N.",
@@ -197,7 +211,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 10253,
+     "byToday": 10269,
      "full": 0,
      "card": "shop",
      "sd": 9,
@@ -220,7 +234,7 @@
      "week": 775,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 10253,
+     "byToday": 10269,
      "full": 0,
      "card": "shop",
      "sd": 7,
@@ -246,7 +260,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 10253,
+     "byToday": 10269,
      "full": 0,
      "card": "shop",
      "sd": 8,
@@ -266,7 +280,7 @@
    "sold": 31815,
    "today": 73,
    "target": 77932,
-   "pace": 37051,
+   "pace": 37107,
    "people": [
     {
      "name": "Jalyn B.",
@@ -275,7 +289,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 4117,
+     "byToday": 4123,
      "full": 0,
      "card": "rb",
      "sd": 7,
@@ -298,7 +312,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 4117,
+     "byToday": 4123,
      "full": 0,
      "card": "rb",
      "sd": 8,
@@ -326,7 +340,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 4117,
+     "byToday": 4123,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -343,13 +357,13 @@
     },
     {
      "name": "Madison M.",
-     "all": 4533,
-     "today": 0,
-     "week": 304,
+     "all": 4570,
+     "today": 37,
+     "week": 341,
      "elsewhere": [
       {
        "team": "Pro Shop",
-       "amt": 1833,
+       "amt": 1869,
        "courts": false
       },
       {
@@ -359,10 +373,10 @@
       }
      ],
      "goal": 8659,
-     "byToday": 4117,
+     "byToday": 4123,
      "full": 0,
      "card": "rb",
-     "sd": 10,
+     "sd": 11,
      "cards": 0,
      "cur": [
       "nabev15",
@@ -387,7 +401,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 4117,
+     "byToday": 4123,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -410,7 +424,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 4117,
+     "byToday": 4123,
      "full": 0,
      "card": "rb",
      "sd": 6,
@@ -433,7 +447,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 4117,
+     "byToday": 4123,
      "full": 0,
      "card": "rb",
      "sd": 6,
@@ -454,7 +468,7 @@
      "week": 233,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 4117,
+     "byToday": 4123,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -474,7 +488,7 @@
      "week": 115,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 4117,
+     "byToday": 4123,
      "full": 0,
      "card": "rb",
      "sd": 3,
@@ -494,7 +508,7 @@
    "sold": 1430,
    "today": 0,
    "target": 4411,
-   "pace": 2097,
+   "pace": 2100,
    "people": []
   }
  ]

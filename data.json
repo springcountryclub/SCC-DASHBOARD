@@ -2,9 +2,9 @@
  "day": "2026-12-17",
  "month": "December 2026",
  "goal": 147041,
- "sold": 46045,
- "pace": 75533,
- "today": 179,
+ "sold": 46185,
+ "pace": 75711,
+ "today": 319,
  "todayGoal": 4801,
  "todayLY": 4860,
  "lyDate": "2025-12-18",
@@ -137,14 +137,16 @@
    ]
   ]
  },
- "asOf": "2026-12-17T16:30:55.000Z",
+ "asOf": "2026-12-17T17:01:05.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
    "team": "Pro Shop",
-   "today": 107,
+   "today": 227,
    "card": "shop",
-   "got": [],
+   "got": [
+    "more9"
+   ],
    "cards": 0,
    "prog": {
     "nabev10": 0,
@@ -167,21 +169,35 @@
     "lunch3": 0,
     "dinner2": 0
    }
+  },
+  {
+   "name": "Manuela G.",
+   "team": "Range & Bar",
+   "today": 20,
+   "card": "rb",
+   "got": [],
+   "cards": 0,
+   "prog": {
+    "nabev15": 0,
+    "liquor3": 0,
+    "lunch3": 0,
+    "dinner2": 0
+   }
   }
  ],
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 11748,
-   "today": 107,
+   "sold": 11868,
+   "today": 227,
    "target": 64698,
-   "pace": 33235,
+   "pace": 33313,
    "people": [
     {
      "name": "Lucia N.",
-     "all": 5936,
-     "today": 107,
-     "week": 458,
+     "all": 6056,
+     "today": 227,
+     "week": 578,
      "elsewhere": [
       {
        "team": "Pickleball",
@@ -195,7 +211,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 11078,
+     "byToday": 11104,
      "full": 0,
      "card": "shop",
      "sd": 11,
@@ -218,7 +234,7 @@
      "week": 1280,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 11078,
+     "byToday": 11104,
      "full": 0,
      "card": "shop",
      "sd": 8,
@@ -244,7 +260,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 11078,
+     "byToday": 11104,
      "full": 0,
      "card": "shop",
      "sd": 8,
@@ -261,10 +277,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 32867,
-   "today": 71,
+   "sold": 32887,
+   "today": 91,
    "target": 77932,
-   "pace": 40033,
+   "pace": 40127,
    "people": [
     {
      "name": "Jalyn B.",
@@ -273,7 +289,7 @@
      "week": 244,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4003,
+     "byToday": 4013,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -296,7 +312,7 @@
      "week": 160,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4003,
+     "byToday": 4013,
      "full": 0,
      "card": "rb",
      "sd": 10,
@@ -329,7 +345,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 4003,
+     "byToday": 4013,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -357,7 +373,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 4003,
+     "byToday": 4013,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -385,7 +401,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 4003,
+     "byToday": 4013,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -408,7 +424,7 @@
      "week": 10,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4003,
+     "byToday": 4013,
      "full": 0,
      "card": "rb",
      "sd": 7,
@@ -426,15 +442,15 @@
     },
     {
      "name": "Manuela G.",
-     "all": 1403,
-     "today": 0,
-     "week": 0,
+     "all": 1423,
+     "today": 20,
+     "week": 20,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4003,
+     "byToday": 4013,
      "full": 0,
      "card": "rb",
-     "sd": 6,
+     "sd": 7,
      "cards": 0,
      "cur": [
       "coffee",
@@ -452,7 +468,7 @@
      "week": 284,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4003,
+     "byToday": 4013,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -472,7 +488,7 @@
      "week": 264,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4003,
+     "byToday": 4013,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -492,7 +508,7 @@
      "week": 438,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4003,
+     "byToday": 4013,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -508,7 +524,7 @@
    "sold": 1430,
    "today": 0,
    "target": 4411,
-   "pace": 2266,
+   "pace": 2271,
    "people": []
   }
  ]

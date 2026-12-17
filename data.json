@@ -1,14 +1,14 @@
 {
- "day": "2026-12-16",
+ "day": "2026-12-17",
  "month": "December 2026",
  "goal": 147041,
  "sold": 45867,
- "pace": 74333,
- "today": 1407,
- "todayGoal": 3112,
- "todayLY": 2729,
- "lyDate": "2025-12-17",
- "mtdLY": 50377,
+ "pace": 74739,
+ "today": 0,
+ "todayGoal": 4801,
+ "todayLY": 4860,
+ "lyDate": "2025-12-18",
+ "mtdLY": 55237,
  "monthLY": 117798,
  "lyFrom": "2025-12-02",
  "cards": {
@@ -138,110 +138,19 @@
   ]
  },
  "asOf": "2026-12-17T04:09:25.000Z",
- "todayPeople": [
-  {
-   "name": "William T.",
-   "team": "Range & Bar",
-   "today": 438,
-   "card": "rb",
-   "got": [
-    "liquor3"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 4,
-    "liquor3": 3,
-    "lunch3": 2,
-    "dinner2": 1
-   }
-  },
-  {
-   "name": "Sara W.",
-   "team": "Pro Shop",
-   "today": 391,
-   "card": "shop",
-   "got": [
-    "dmerch",
-    "lesson",
-    "more9"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev10": 4,
-    "snack5": 2
-   }
-  },
-  {
-   "name": "Lucia N.",
-   "team": "Pro Shop",
-   "today": 351,
-   "card": "shop",
-   "got": [],
-   "cards": 0,
-   "prog": {
-    "nabev10": 1,
-    "snack5": 0
-   }
-  },
-  {
-   "name": "Jalyn B.",
-   "team": "Range & Bar",
-   "today": 128,
-   "card": "rb",
-   "got": [],
-   "cards": 0,
-   "prog": {
-    "nabev15": 1,
-    "liquor3": 0,
-    "lunch3": 0,
-    "dinner2": 0
-   }
-  },
-  {
-   "name": "Campbell W.",
-   "team": "Range & Bar",
-   "today": 89,
-   "card": "rb",
-   "got": [
-    "coffee",
-    "breakfast",
-    "dinner2"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 6,
-    "liquor3": 0,
-    "lunch3": 0,
-    "dinner2": 2
-   }
-  },
-  {
-   "name": "Chisom N.",
-   "team": "Range & Bar",
-   "today": 10,
-   "card": "rb",
-   "got": [],
-   "cards": 0,
-   "prog": {
-    "nabev15": 2,
-    "liquor3": 0,
-    "lunch3": 0,
-    "dinner2": 0
-   }
-  }
- ],
+ "todayPeople": [],
  "teams": [
   {
    "name": "Pro Shop",
    "sold": 11641,
-   "today": 742,
+   "today": 0,
    "target": 64698,
-   "pace": 32707,
+   "pace": 32885,
    "people": [
     {
      "name": "Lucia N.",
      "all": 5829,
-     "today": 351,
+     "today": 0,
      "week": 351,
      "elsewhere": [
       {
@@ -256,7 +165,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 10902,
+     "byToday": 10962,
      "full": 0,
      "card": "shop",
      "sd": 10,
@@ -275,11 +184,11 @@
     {
      "name": "Sara W.",
      "all": 2605,
-     "today": 391,
+     "today": 0,
      "week": 1280,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 10902,
+     "byToday": 10962,
      "full": 0,
      "card": "shop",
      "sd": 8,
@@ -305,7 +214,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 10902,
+     "byToday": 10962,
      "full": 0,
      "card": "shop",
      "sd": 8,
@@ -323,18 +232,18 @@
   {
    "name": "Range & Bar",
    "sold": 32796,
-   "today": 665,
+   "today": 0,
    "target": 77932,
-   "pace": 39397,
+   "pace": 39612,
    "people": [
     {
      "name": "Jalyn B.",
      "all": 10289,
-     "today": 128,
+     "today": 0,
      "week": 244,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 3940,
+     "byToday": 3961,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -353,11 +262,11 @@
     {
      "name": "Campbell W.",
      "all": 7516,
-     "today": 89,
+     "today": 0,
      "week": 89,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 3940,
+     "byToday": 3961,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -390,7 +299,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 3940,
+     "byToday": 3961,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -418,7 +327,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 3940,
+     "byToday": 3961,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -446,7 +355,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 3940,
+     "byToday": 3961,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -465,11 +374,11 @@
     {
      "name": "Chisom N.",
      "all": 2208,
-     "today": 10,
+     "today": 0,
      "week": 10,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 3940,
+     "byToday": 3961,
      "full": 0,
      "card": "rb",
      "sd": 7,
@@ -492,7 +401,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 3940,
+     "byToday": 3961,
      "full": 0,
      "card": "rb",
      "sd": 6,
@@ -513,7 +422,7 @@
      "week": 284,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 3940,
+     "byToday": 3961,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -533,7 +442,7 @@
      "week": 264,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 3940,
+     "byToday": 3961,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -549,11 +458,11 @@
     {
      "name": "William T.",
      "all": 438,
-     "today": 438,
+     "today": 0,
      "week": 438,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 3940,
+     "byToday": 3961,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -569,7 +478,7 @@
    "sold": 1430,
    "today": 0,
    "target": 4411,
-   "pace": 2230,
+   "pace": 2242,
    "people": []
   }
  ]

@@ -2,9 +2,9 @@
  "day": "2026-12-19",
  "month": "December 2026",
  "goal": 147041,
- "sold": 55238,
- "pace": 89985,
- "today": 3710,
+ "sold": 55372,
+ "pace": 90271,
+ "today": 3844,
  "todayGoal": 8019,
  "todayLY": 5092,
  "lyDate": "2025-12-20",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2026-12-19T22:01:50.000Z",
+ "asOf": "2026-12-19T22:31:58.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
@@ -160,6 +160,27 @@
    }
   },
   {
+   "name": "Chisom N.",
+   "team": "Range & Bar",
+   "today": 505,
+   "card": "rb",
+   "got": [
+    "coffee",
+    "liquor3",
+    "breakfast",
+    "lunch3",
+    "dinner2",
+    "apps"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 12,
+    "liquor3": 3,
+    "lunch3": 3,
+    "dinner2": 2
+   }
+  },
+  {
    "name": "Madison M.",
    "team": "Range & Bar",
    "today": 499,
@@ -171,26 +192,6 @@
     "liquor3": 0,
     "lunch3": 0,
     "dinner2": 0
-   }
-  },
-  {
-   "name": "Chisom N.",
-   "team": "Range & Bar",
-   "today": 371,
-   "card": "rb",
-   "got": [
-    "coffee",
-    "breakfast",
-    "lunch3",
-    "dinner2",
-    "apps"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 12,
-    "liquor3": 0,
-    "lunch3": 3,
-    "dinner2": 2
    }
   },
   {
@@ -247,7 +248,7 @@
    "sold": 16515,
    "today": 2594,
    "target": 64698,
-   "pace": 39593,
+   "pace": 39719,
    "people": [
     {
      "name": "Lucia N.",
@@ -267,7 +268,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 13198,
+     "byToday": 13240,
      "full": 0,
      "card": "shop",
      "sd": 13,
@@ -291,7 +292,7 @@
      "week": 1280,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 13198,
+     "byToday": 13240,
      "full": 0,
      "card": "shop",
      "sd": 8,
@@ -317,7 +318,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 13198,
+     "byToday": 13240,
      "full": 0,
      "card": "shop",
      "sd": 10,
@@ -335,10 +336,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 37054,
-   "today": 931,
+   "sold": 37188,
+   "today": 1065,
    "target": 77932,
-   "pace": 47692,
+   "pace": 47844,
    "people": [
     {
      "name": "Jalyn B.",
@@ -347,7 +348,7 @@
      "week": 1230,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4769,
+     "byToday": 4784,
      "full": 0,
      "card": "rb",
      "sd": 10,
@@ -370,7 +371,7 @@
      "week": 593,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4769,
+     "byToday": 4784,
      "full": 0,
      "card": "rb",
      "sd": 12,
@@ -403,7 +404,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 4769,
+     "byToday": 4784,
      "full": 0,
      "card": "rb",
      "sd": 13,
@@ -432,7 +433,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 4769,
+     "byToday": 4784,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -449,12 +450,12 @@
     },
     {
      "name": "Chisom N.",
-     "all": 2579,
-     "today": 371,
-     "week": 382,
+     "all": 2713,
+     "today": 505,
+     "week": 516,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4769,
+     "byToday": 4784,
      "full": 0,
      "card": "rb",
      "sd": 8,
@@ -484,7 +485,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 4769,
+     "byToday": 4784,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -507,7 +508,7 @@
      "week": 678,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4769,
+     "byToday": 4784,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -528,7 +529,7 @@
      "week": 648,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4769,
+     "byToday": 4784,
      "full": 0,
      "card": "rb",
      "sd": 5,
@@ -548,7 +549,7 @@
      "week": 1494,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4769,
+     "byToday": 4784,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -568,7 +569,7 @@
      "week": 264,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 4769,
+     "byToday": 4784,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -588,7 +589,7 @@
    "sold": 1670,
    "today": 185,
    "target": 4411,
-   "pace": 2700,
+   "pace": 2708,
    "people": []
   }
  ]

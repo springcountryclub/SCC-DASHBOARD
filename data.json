@@ -2,9 +2,9 @@
  "day": "2026-12-21",
  "month": "December 2026",
  "goal": 147041,
- "sold": 60802,
- "pace": 102483,
- "today": 2278,
+ "sold": 60807,
+ "pace": 102557,
+ "today": 2283,
  "todayGoal": 2093,
  "todayLY": 3313,
  "lyDate": "2025-12-22",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2026-12-22T02:30:43.000Z",
+ "asOf": "2026-12-22T03:31:01.000Z",
  "todayPeople": [
   {
    "name": "Sara W.",
@@ -158,7 +158,7 @@
   {
    "name": "Jalyn B.",
    "team": "Range & Bar",
-   "today": 493,
+   "today": 498,
    "card": "rb",
    "got": [
     "liquor3",
@@ -239,7 +239,7 @@
    "sold": 18862,
    "today": 1396,
    "target": 64698,
-   "pace": 45092,
+   "pace": 45125,
    "people": [
     {
      "name": "Lucia N.",
@@ -259,7 +259,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 15031,
+     "byToday": 15042,
      "full": 0,
      "card": "shop",
      "sd": 14,
@@ -283,7 +283,7 @@
      "week": 1193,
      "elsewhere": [],
      "goal": 21566,
-     "byToday": 15031,
+     "byToday": 15042,
      "full": 0,
      "card": "shop",
      "sd": 9,
@@ -309,7 +309,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 15031,
+     "byToday": 15042,
      "full": 0,
      "card": "shop",
      "sd": 12,
@@ -327,19 +327,19 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 40081,
-   "today": 752,
+   "sold": 40085,
+   "today": 757,
    "target": 77932,
-   "pace": 54316,
+   "pace": 54355,
    "people": [
     {
      "name": "Jalyn B.",
-     "all": 12008,
-     "today": 493,
-     "week": 493,
+     "all": 12013,
+     "today": 498,
+     "week": 498,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 5432,
+     "byToday": 5436,
      "full": 0,
      "card": "rb",
      "sd": 12,
@@ -362,7 +362,7 @@
      "week": 72,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 5432,
+     "byToday": 5436,
      "full": 0,
      "card": "rb",
      "sd": 14,
@@ -395,7 +395,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 5432,
+     "byToday": 5436,
      "full": 0,
      "card": "rb",
      "sd": 15,
@@ -424,7 +424,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 5432,
+     "byToday": 5436,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -452,7 +452,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 5432,
+     "byToday": 5436,
      "full": 0,
      "card": "rb",
      "sd": 10,
@@ -482,7 +482,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 5432,
+     "byToday": 5436,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -505,7 +505,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 5432,
+     "byToday": 5436,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -526,7 +526,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 5432,
+     "byToday": 5436,
      "full": 0,
      "card": "rb",
      "sd": 4,
@@ -552,7 +552,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 5432,
+     "byToday": 5436,
      "full": 0,
      "card": "rb",
      "sd": 7,
@@ -572,7 +572,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 5432,
+     "byToday": 5436,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -592,7 +592,7 @@
    "sold": 1860,
    "today": 130,
    "target": 4411,
-   "pace": 3074,
+   "pace": 3077,
    "people": []
   }
  ]

@@ -2,9 +2,9 @@
  "day": "2026-12-22",
  "month": "December 2026",
  "goal": 147041,
- "sold": 63161,
+ "sold": 63490,
  "pace": 105407,
- "today": 2354,
+ "today": 2683,
  "todayGoal": 2849,
  "todayLY": 4672,
  "lyDate": "2025-12-23",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2026-12-23T03:36:23.000Z",
+ "asOf": "2026-12-23T04:06:33.000Z",
  "todayPeople": [
   {
    "name": "Sara W.",
@@ -158,6 +158,27 @@
    }
   },
   {
+   "name": "Ariana H.",
+   "team": "Range & Bar",
+   "today": 584,
+   "card": "rb",
+   "got": [
+    "coffee",
+    "liquor3",
+    "wbottle",
+    "lunch3",
+    "dinner2",
+    "apps"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 8,
+    "liquor3": 3,
+    "lunch3": 3,
+    "dinner2": 2
+   }
+  },
+  {
    "name": "William T.",
    "team": "Range & Bar",
    "today": 431,
@@ -171,24 +192,6 @@
     "liquor3": 0,
     "lunch3": 0,
     "dinner2": 0
-   }
-  },
-  {
-   "name": "Ariana H.",
-   "team": "Range & Bar",
-   "today": 254,
-   "card": "rb",
-   "got": [
-    "lunch3",
-    "dinner2",
-    "apps"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 6,
-    "liquor3": 1,
-    "lunch3": 3,
-    "dinner2": 2
    }
   },
   {
@@ -321,8 +324,8 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 40906,
-   "today": 821,
+   "sold": 41236,
+   "today": 1150,
    "target": 77932,
    "pace": 55865,
    "people": [
@@ -493,6 +496,33 @@
      ]
     },
     {
+     "name": "Ariana H.",
+     "all": 2371,
+     "today": 584,
+     "week": 584,
+     "elsewhere": [
+      {
+       "team": "Pickleball",
+       "amt": 40,
+       "courts": true
+      }
+     ],
+     "goal": 7793,
+     "byToday": 5587,
+     "full": 0,
+     "card": "rb",
+     "sd": 8,
+     "cards": 0,
+     "cur": [
+      "coffee",
+      "liquor3",
+      "wbottle",
+      "lunch3",
+      "dinner2",
+      "apps"
+     ]
+    },
+    {
      "name": "William T.",
      "all": 2291,
      "today": 431,
@@ -528,32 +558,6 @@
       "coffee",
       "nabev15",
       "breakfast",
-      "lunch3",
-      "dinner2",
-      "apps"
-     ]
-    },
-    {
-     "name": "Ariana H.",
-     "all": 2041,
-     "today": 254,
-     "week": 254,
-     "elsewhere": [
-      {
-       "team": "Pickleball",
-       "amt": 40,
-       "courts": true
-      }
-     ],
-     "goal": 7793,
-     "byToday": 5587,
-     "full": 0,
-     "card": "rb",
-     "sd": 8,
-     "cards": 0,
-     "cur": [
-      "coffee",
-      "liquor3",
       "lunch3",
       "dinner2",
       "apps"

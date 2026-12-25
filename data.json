@@ -2,9 +2,9 @@
  "day": "2026-12-25",
  "month": "December 2026",
  "goal": 147041,
- "sold": 69275,
- "pace": 114891,
- "today": 675,
+ "sold": 69449,
+ "pace": 114997,
+ "today": 849,
  "todayGoal": 2958,
  "todayLY": 2042,
  "lyDate": "2025-12-25",
@@ -137,15 +137,16 @@
    ]
   ]
  },
- "asOf": "2026-12-25T18:31:09.000Z",
+ "asOf": "2026-12-25T19:01:19.000Z",
  "todayPeople": [
   {
    "name": "Jim D.",
    "team": "Pro Shop",
-   "today": 579,
+   "today": 719,
    "card": "shop",
    "got": [
-    "gmerch"
+    "gmerch",
+    "more9"
    ],
    "cards": 0,
    "prog": {
@@ -156,13 +157,16 @@
   {
    "name": "Khrystin R.",
    "team": "Range & Bar",
-   "today": 96,
+   "today": 130,
    "card": "rb",
-   "got": [],
+   "got": [
+    "liquor3",
+    "breakfast"
+   ],
    "cards": 0,
    "prog": {
     "nabev15": 0,
-    "liquor3": 2,
+    "liquor3": 3,
     "lunch3": 0,
     "dinner2": 0
    }
@@ -171,10 +175,10 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 24169,
-   "today": 579,
+   "sold": 24309,
+   "today": 719,
    "target": 64698,
-   "pace": 50552,
+   "pace": 50599,
    "people": [
     {
      "name": "Lucia N.",
@@ -194,7 +198,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 16851,
+     "byToday": 16866,
      "full": 0,
      "card": "shop",
      "sd": 16,
@@ -224,7 +228,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 16851,
+     "byToday": 16866,
      "full": 0,
      "card": "shop",
      "sd": 11,
@@ -240,9 +244,9 @@
     },
     {
      "name": "Jim D.",
-     "all": 3734,
-     "today": 579,
-     "week": 1289,
+     "all": 3874,
+     "today": 719,
+     "week": 1429,
      "elsewhere": [
       {
        "team": "Pickleball",
@@ -251,7 +255,7 @@
       }
      ],
      "goal": 21566,
-     "byToday": 16851,
+     "byToday": 16866,
      "full": 0,
      "card": "shop",
      "sd": 14,
@@ -269,10 +273,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 43024,
-   "today": 96,
+   "sold": 43058,
+   "today": 130,
    "target": 77932,
-   "pace": 60892,
+   "pace": 60948,
    "people": [
     {
      "name": "Jalyn B.",
@@ -281,7 +285,7 @@
      "week": 498,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 6089,
+     "byToday": 6095,
      "full": 0,
      "card": "rb",
      "sd": 12,
@@ -304,7 +308,7 @@
      "week": 350,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 6089,
+     "byToday": 6095,
      "full": 0,
      "card": "rb",
      "sd": 15,
@@ -337,7 +341,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 6089,
+     "byToday": 6095,
      "full": 0,
      "card": "rb",
      "sd": 16,
@@ -366,7 +370,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 6089,
+     "byToday": 6095,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -394,7 +398,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 6089,
+     "byToday": 6095,
      "full": 0,
      "card": "rb",
      "sd": 12,
@@ -424,7 +428,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 6089,
+     "byToday": 6095,
      "full": 0,
      "card": "rb",
      "sd": 7,
@@ -446,7 +450,7 @@
      "week": 655,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 6089,
+     "byToday": 6095,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -474,7 +478,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 6089,
+     "byToday": 6095,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -503,7 +507,7 @@
       }
      ],
      "goal": 7793,
-     "byToday": 6089,
+     "byToday": 6095,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -519,12 +523,12 @@
     },
     {
      "name": "Khrystin R.",
-     "all": 1357,
-     "today": 96,
-     "week": 234,
+     "all": 1391,
+     "today": 130,
+     "week": 268,
      "elsewhere": [],
      "goal": 7793,
-     "byToday": 6089,
+     "byToday": 6095,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -544,7 +548,7 @@
    "sold": 2082,
    "today": 0,
    "target": 4411,
-   "pace": 3447,
+   "pace": 3450,
    "people": []
   }
  ]

@@ -2,9 +2,9 @@
  "day": "2026-12-28",
  "month": "December 2026",
  "goal": 147041,
- "sold": 84639,
- "pace": 133093,
- "today": 1417,
+ "sold": 84805,
+ "pace": 133168,
+ "today": 1583,
  "todayGoal": 2093,
  "todayLY": 2631,
  "lyDate": "2025-12-29",
@@ -137,12 +137,12 @@
    ]
   ]
  },
- "asOf": "2026-12-28T18:07:04.000Z",
+ "asOf": "2026-12-28T18:37:17.000Z",
  "todayPeople": [
   {
    "name": "Sara W.",
    "team": "Pro Shop",
-   "today": 1353,
+   "today": 1474,
    "card": "shop",
    "got": [
     "gmerch",
@@ -150,14 +150,14 @@
    ],
    "cards": 0,
    "prog": {
-    "nabev10": 5,
+    "nabev10": 6,
     "snack5": 0
    }
   },
   {
    "name": "Campbell W.",
    "team": "Range & Bar",
-   "today": 64,
+   "today": 109,
    "card": "rb",
    "got": [
     "coffee",
@@ -165,7 +165,7 @@
    ],
    "cards": 0,
    "prog": {
-    "nabev15": 0,
+    "nabev15": 1,
     "liquor3": 0,
     "lunch3": 0,
     "dinner2": 0
@@ -175,10 +175,10 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 33341,
-   "today": 1353,
+   "sold": 33462,
+   "today": 1474,
    "target": 64698,
-   "pace": 58561,
+   "pace": 58594,
    "people": [
     {
      "name": "Lucia N.",
@@ -198,7 +198,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 14640,
+     "byToday": 14648,
      "full": 0,
      "card": "shop",
      "sd": 18,
@@ -223,7 +223,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 14640,
+     "byToday": 14648,
      "full": 0,
      "card": "shop",
      "sd": 18,
@@ -242,9 +242,9 @@
     },
     {
      "name": "Sara W.",
-     "all": 7072,
-     "today": 1353,
-     "week": 1353,
+     "all": 7193,
+     "today": 1474,
+     "week": 1474,
      "elsewhere": [
       {
        "team": "Pickleball",
@@ -253,7 +253,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 14640,
+     "byToday": 14648,
      "full": 0,
      "card": "shop",
      "sd": 12,
@@ -280,7 +280,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 14640,
+     "byToday": 14648,
      "full": 0,
      "card": "shop",
      "sd": 16,
@@ -301,10 +301,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 49018,
-   "today": 64,
+   "sold": 49063,
+   "today": 109,
    "target": 77932,
-   "pace": 70539,
+   "pace": 70579,
    "people": [
     {
      "name": "Jalyn B.",
@@ -313,7 +313,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 7838,
+     "byToday": 7842,
      "full": 0,
      "card": "rb",
      "sd": 14,
@@ -331,12 +331,12 @@
     },
     {
      "name": "Campbell W.",
-     "all": 9765,
-     "today": 64,
-     "week": 64,
+     "all": 9810,
+     "today": 109,
+     "week": 109,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 7838,
+     "byToday": 7842,
      "full": 0,
      "card": "rb",
      "sd": 19,
@@ -365,7 +365,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 7838,
+     "byToday": 7842,
      "full": 0,
      "card": "rb",
      "sd": 14,
@@ -395,7 +395,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 7838,
+     "byToday": 7842,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -423,7 +423,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 7838,
+     "byToday": 7842,
      "full": 0,
      "card": "rb",
      "sd": 8,
@@ -445,7 +445,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 7838,
+     "byToday": 7842,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -473,7 +473,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 7838,
+     "byToday": 7842,
      "full": 0,
      "card": "rb",
      "sd": 10,
@@ -501,7 +501,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 7838,
+     "byToday": 7842,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -524,7 +524,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 7838,
+     "byToday": 7842,
      "full": 0,
      "card": "rb",
      "sd": 12,
@@ -544,7 +544,7 @@
    "sold": 2279,
    "today": 0,
    "target": 4411,
-   "pace": 3993,
+   "pace": 3995,
    "people": []
   }
  ]

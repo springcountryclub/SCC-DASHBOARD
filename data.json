@@ -2,9 +2,9 @@
  "day": "2026-12-29",
  "month": "December 2026",
  "goal": 147041,
- "sold": 88559,
- "pace": 135347,
- "today": 964,
+ "sold": 88834,
+ "pace": 135449,
+ "today": 1239,
  "todayGoal": 2849,
  "todayLY": 3611,
  "lyDate": "2025-12-30",
@@ -137,15 +137,49 @@
    ]
   ]
  },
- "asOf": "2026-12-29T17:33:38.000Z",
- "todayPeople": [],
+ "asOf": "2026-12-29T18:03:53.000Z",
+ "todayPeople": [
+  {
+   "name": "Sara W.",
+   "team": "Pro Shop",
+   "today": 1129,
+   "card": "shop",
+   "got": [
+    "gmerch",
+    "liquor",
+    "nabev10",
+    "more9"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev10": 10,
+    "snack5": 1
+   }
+  },
+  {
+   "name": "Khrystin R.",
+   "team": "Range & Bar",
+   "today": 110,
+   "card": "rb",
+   "got": [
+    "coffee"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 3,
+    "liquor3": 2,
+    "lunch3": 0,
+    "dinner2": 0
+   }
+  }
+ ],
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 35636,
-   "today": 913,
+   "sold": 35852,
+   "today": 1129,
    "target": 64698,
-   "pace": 59553,
+   "pace": 59597,
    "people": [
     {
      "name": "Lucia N.",
@@ -165,7 +199,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 14888,
+     "byToday": 14899,
      "full": 0,
      "card": "shop",
      "sd": 18,
@@ -190,7 +224,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 14888,
+     "byToday": 14899,
      "full": 0,
      "card": "shop",
      "sd": 19,
@@ -209,9 +243,9 @@
     },
     {
      "name": "Sara W.",
-     "all": 7858,
-     "today": 0,
-     "week": 2139,
+     "all": 8987,
+     "today": 1129,
+     "week": 3268,
      "elsewhere": [
       {
        "team": "Pickleball",
@@ -220,16 +254,17 @@
       }
      ],
      "goal": 16175,
-     "byToday": 14888,
+     "byToday": 14899,
      "full": 0,
      "card": "shop",
-     "sd": 12,
+     "sd": 13,
      "cards": 0,
      "cur": [
       "gmerch",
       "dmerch",
       "lesson",
       "liquor",
+      "nabev10",
       "more9",
       "court"
      ]
@@ -247,7 +282,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 14888,
+     "byToday": 14899,
      "full": 0,
      "card": "shop",
      "sd": 17,
@@ -258,10 +293,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 50418,
-   "today": 51,
+   "sold": 50477,
+   "today": 110,
    "target": 77932,
-   "pace": 71734,
+   "pace": 71788,
    "people": [
     {
      "name": "Jalyn B.",
@@ -270,7 +305,7 @@
      "week": 269,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 7970,
+     "byToday": 7976,
      "full": 0,
      "card": "rb",
      "sd": 15,
@@ -293,7 +328,7 @@
      "week": 383,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 7970,
+     "byToday": 7976,
      "full": 0,
      "card": "rb",
      "sd": 19,
@@ -322,7 +357,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 7970,
+     "byToday": 7976,
      "full": 0,
      "card": "rb",
      "sd": 15,
@@ -352,7 +387,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 7970,
+     "byToday": 7976,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -380,7 +415,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 7970,
+     "byToday": 7976,
      "full": 0,
      "card": "rb",
      "sd": 8,
@@ -402,7 +437,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 7970,
+     "byToday": 7976,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -430,7 +465,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 7970,
+     "byToday": 7976,
      "full": 0,
      "card": "rb",
      "sd": 10,
@@ -458,7 +493,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 7970,
+     "byToday": 7976,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -476,15 +511,15 @@
     },
     {
      "name": "Khrystin R.",
-     "all": 1916,
-     "today": 0,
-     "week": 0,
+     "all": 2026,
+     "today": 110,
+     "week": 110,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 7970,
+     "byToday": 7976,
      "full": 0,
      "card": "rb",
-     "sd": 12,
+     "sd": 13,
      "cards": 0,
      "cur": [
       "coffee",
@@ -501,7 +536,7 @@
    "sold": 2505,
    "today": 0,
    "target": 4411,
-   "pace": 4060,
+   "pace": 4063,
    "people": []
   }
  ]

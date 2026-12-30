@@ -2,9 +2,9 @@
  "day": "2026-12-29",
  "month": "December 2026",
  "goal": 147041,
- "sold": 91570,
- "pace": 136782,
- "today": 3975,
+ "sold": 91620,
+ "pace": 136883,
+ "today": 4025,
  "todayGoal": 2849,
  "todayLY": 3611,
  "lyDate": "2025-12-30",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2026-12-30T00:36:44.000Z",
+ "asOf": "2026-12-30T01:06:57.000Z",
  "todayPeople": [
   {
    "name": "Sara W.",
@@ -178,6 +178,25 @@
    }
   },
   {
+   "name": "William T.",
+   "team": "Range & Bar",
+   "today": 579,
+   "card": "rb",
+   "got": [
+    "coffee",
+    "liquor3",
+    "dinner2",
+    "apps"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 9,
+    "liquor3": 3,
+    "lunch3": 0,
+    "dinner2": 2
+   }
+  },
+  {
    "name": "Madison M.",
    "team": "Pro Shop",
    "today": 550,
@@ -192,25 +211,6 @@
    "prog": {
     "nabev10": 3,
     "snack5": 4
-   }
-  },
-  {
-   "name": "William T.",
-   "team": "Range & Bar",
-   "today": 529,
-   "card": "rb",
-   "got": [
-    "coffee",
-    "liquor3",
-    "dinner2",
-    "apps"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 9,
-    "liquor3": 3,
-    "lunch3": 0,
-    "dinner2": 2
    }
   },
   {
@@ -240,7 +240,7 @@
    "sold": 37147,
    "today": 2424,
    "target": 64698,
-   "pace": 60184,
+   "pace": 60229,
    "people": [
     {
      "name": "Lucia N.",
@@ -260,7 +260,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 15046,
+     "byToday": 15057,
      "full": 0,
      "card": "shop",
      "sd": 18,
@@ -285,7 +285,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 15046,
+     "byToday": 15057,
      "full": 0,
      "card": "shop",
      "sd": 20,
@@ -315,7 +315,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 15046,
+     "byToday": 15057,
      "full": 0,
      "card": "shop",
      "sd": 13,
@@ -343,7 +343,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 15046,
+     "byToday": 15057,
      "full": 0,
      "card": "shop",
      "sd": 17,
@@ -354,10 +354,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 51873,
-   "today": 1506,
+   "sold": 51923,
+   "today": 1556,
    "target": 77932,
-   "pace": 72494,
+   "pace": 72548,
    "people": [
     {
      "name": "Jalyn B.",
@@ -366,7 +366,7 @@
      "week": 269,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 8055,
+     "byToday": 8061,
      "full": 0,
      "card": "rb",
      "sd": 15,
@@ -389,7 +389,7 @@
      "week": 383,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 8055,
+     "byToday": 8061,
      "full": 0,
      "card": "rb",
      "sd": 19,
@@ -418,7 +418,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8055,
+     "byToday": 8061,
      "full": 0,
      "card": "rb",
      "sd": 15,
@@ -448,7 +448,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8055,
+     "byToday": 8061,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -465,9 +465,9 @@
     },
     {
      "name": "William T.",
-     "all": 4293,
-     "today": 529,
-     "week": 529,
+     "all": 4343,
+     "today": 579,
+     "week": 579,
      "elsewhere": [
       {
        "team": "Pickleball",
@@ -476,7 +476,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8055,
+     "byToday": 8061,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -504,7 +504,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8055,
+     "byToday": 8061,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -526,7 +526,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 8055,
+     "byToday": 8061,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -548,7 +548,7 @@
      "week": 635,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 8055,
+     "byToday": 8061,
      "full": 0,
      "card": "rb",
      "sd": 13,
@@ -575,7 +575,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8055,
+     "byToday": 8061,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -598,7 +598,7 @@
    "sold": 2550,
    "today": 45,
    "target": 4411,
-   "pace": 4103,
+   "pace": 4106,
    "people": []
   }
  ]

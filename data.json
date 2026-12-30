@@ -1,14 +1,14 @@
 {
- "day": "2026-12-29",
+ "day": "2026-12-30",
  "month": "December 2026",
  "goal": 147041,
- "sold": 92234,
- "pace": 137270,
- "today": 4639,
- "todayGoal": 2849,
- "todayLY": 3611,
- "lyDate": "2025-12-30",
- "mtdLY": 109737,
+ "sold": 92345,
+ "pace": 137526,
+ "today": 111,
+ "todayGoal": 3112,
+ "todayLY": 4596,
+ "lyDate": "2025-12-31",
+ "mtdLY": 114333,
  "monthLY": 117798,
  "lyFrom": "2025-12-02",
  "cards": {
@@ -137,112 +137,28 @@
    ]
   ]
  },
- "asOf": "2026-12-30T04:08:09.000Z",
+ "asOf": "2026-12-30T14:09:15.000Z",
  "todayPeople": [
   {
    "name": "Sara W.",
    "team": "Pro Shop",
-   "today": 1918,
+   "today": 111,
    "card": "shop",
-   "got": [
-    "gmerch",
-    "liquor",
-    "nabev10",
-    "more9",
-    "court"
-   ],
+   "got": [],
    "cards": 0,
    "prog": {
-    "nabev10": 10,
-    "snack5": 4
-   }
-  },
-  {
-   "name": "William T.",
-   "team": "Range & Bar",
-   "today": 1194,
-   "card": "rb",
-   "got": [
-    "coffee",
-    "nabev15",
-    "liquor3",
-    "wbottle",
-    "dinner2",
-    "apps"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 15,
-    "liquor3": 3,
-    "lunch3": 0,
-    "dinner2": 2
-   }
-  },
-  {
-   "name": "Khrystin R.",
-   "team": "Range & Bar",
-   "today": 635,
-   "card": "rb",
-   "got": [
-    "coffee",
-    "liquor3",
-    "lunch3",
-    "dinner2",
-    "apps"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 11,
-    "liquor3": 3,
-    "lunch3": 3,
-    "dinner2": 2
-   }
-  },
-  {
-   "name": "Madison M.",
-   "team": "Pro Shop",
-   "today": 550,
-   "card": "shop",
-   "got": [
-    "gmerch",
-    "lesson",
-    "bucket",
-    "more9"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev10": 3,
-    "snack5": 4
-   }
-  },
-  {
-   "name": "Ariana H.",
-   "team": "Range & Bar",
-   "today": 342,
-   "card": "rb",
-   "got": [
-    "coffee",
-    "liquor3",
-    "breakfast",
-    "lunch3",
-    "dinner2"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 11,
-    "liquor3": 3,
-    "lunch3": 3,
-    "dinner2": 2
+    "nabev10": 0,
+    "snack5": 0
    }
   }
  ],
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 37147,
-   "today": 2424,
+   "sold": 37257,
+   "today": 111,
    "target": 64698,
-   "pace": 60399,
+   "pace": 60511,
    "people": [
     {
      "name": "Lucia N.",
@@ -262,7 +178,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 15100,
+     "byToday": 15128,
      "full": 0,
      "card": "shop",
      "sd": 18,
@@ -270,9 +186,37 @@
      "cur": []
     },
     {
+     "name": "Sara W.",
+     "all": 9887,
+     "today": 111,
+     "week": 4168,
+     "elsewhere": [
+      {
+       "team": "Pickleball",
+       "amt": 135,
+       "courts": true
+      }
+     ],
+     "goal": 16175,
+     "byToday": 15128,
+     "full": 0,
+     "card": "shop",
+     "sd": 14,
+     "cards": 0,
+     "cur": [
+      "gmerch",
+      "dmerch",
+      "lesson",
+      "liquor",
+      "nabev10",
+      "more9",
+      "court"
+     ]
+    },
+    {
      "name": "Madison M.",
      "all": 9848,
-     "today": 550,
+     "today": 0,
      "week": 1226,
      "elsewhere": [
       {
@@ -287,7 +231,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 15100,
+     "byToday": 15128,
      "full": 0,
      "card": "shop",
      "sd": 20,
@@ -305,34 +249,6 @@
      ]
     },
     {
-     "name": "Sara W.",
-     "all": 9776,
-     "today": 1918,
-     "week": 4057,
-     "elsewhere": [
-      {
-       "team": "Pickleball",
-       "amt": 135,
-       "courts": true
-      }
-     ],
-     "goal": 16175,
-     "byToday": 15100,
-     "full": 0,
-     "card": "shop",
-     "sd": 13,
-     "cards": 0,
-     "cur": [
-      "gmerch",
-      "dmerch",
-      "lesson",
-      "liquor",
-      "nabev10",
-      "more9",
-      "court"
-     ]
-    },
-    {
      "name": "Jim D.",
      "all": 6168,
      "today": 0,
@@ -345,7 +261,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 15100,
+     "byToday": 15128,
      "full": 0,
      "card": "shop",
      "sd": 17,
@@ -357,9 +273,9 @@
   {
    "name": "Range & Bar",
    "sold": 52538,
-   "today": 2171,
+   "today": 0,
    "target": 77932,
-   "pace": 72753,
+   "pace": 72889,
    "people": [
     {
      "name": "Jalyn B.",
@@ -368,7 +284,7 @@
      "week": 269,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 8084,
+     "byToday": 8099,
      "full": 0,
      "card": "rb",
      "sd": 15,
@@ -391,7 +307,7 @@
      "week": 383,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 8084,
+     "byToday": 8099,
      "full": 0,
      "card": "rb",
      "sd": 19,
@@ -420,7 +336,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8084,
+     "byToday": 8099,
      "full": 0,
      "card": "rb",
      "sd": 15,
@@ -440,7 +356,7 @@
     {
      "name": "William T.",
      "all": 4958,
-     "today": 1194,
+     "today": 0,
      "week": 1194,
      "elsewhere": [
       {
@@ -450,7 +366,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8084,
+     "byToday": 8099,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -479,7 +395,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8084,
+     "byToday": 8099,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -497,7 +413,7 @@
     {
      "name": "Ariana H.",
      "all": 3037,
-     "today": 342,
+     "today": 0,
      "week": 342,
      "elsewhere": [
       {
@@ -507,7 +423,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8084,
+     "byToday": 8099,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -529,7 +445,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 8084,
+     "byToday": 8099,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -547,11 +463,11 @@
     {
      "name": "Khrystin R.",
      "all": 2551,
-     "today": 635,
+     "today": 0,
      "week": 635,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 8084,
+     "byToday": 8099,
      "full": 0,
      "card": "rb",
      "sd": 13,
@@ -578,7 +494,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8084,
+     "byToday": 8099,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -599,9 +515,9 @@
   {
    "name": "Pickleball",
    "sold": 2550,
-   "today": 45,
+   "today": 0,
    "target": 4411,
-   "pace": 4118,
+   "pace": 4126,
    "people": []
   }
  ]

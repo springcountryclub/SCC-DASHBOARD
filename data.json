@@ -2,9 +2,9 @@
  "day": "2026-12-31",
  "month": "December 2026",
  "goal": 147041,
- "sold": 98678,
- "pace": 140906,
- "today": 177,
+ "sold": 99121,
+ "pace": 141381,
+ "today": 620,
  "todayGoal": 6658,
  "todayLY": 4596,
  "lyDate": "2025-12-31",
@@ -137,36 +137,51 @@
    ]
   ]
  },
- "asOf": "2026-12-31T14:06:42.000Z",
+ "asOf": "2026-12-31T15:06:59.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
    "team": "Pro Shop",
-   "today": 177,
+   "today": 595,
    "card": "shop",
    "got": [
-    "gmerch"
+    "gmerch",
+    "more9"
    ],
    "cards": 1,
    "prog": {
-    "nabev10": 0,
+    "nabev10": 2,
     "snack5": 0
+   }
+  },
+  {
+   "name": "Campbell W.",
+   "team": "Range & Bar",
+   "today": 25,
+   "card": "rb",
+   "got": [],
+   "cards": 0,
+   "prog": {
+    "nabev15": 0,
+    "liquor3": 0,
+    "lunch3": 0,
+    "dinner2": 0
    }
   }
  ],
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 40101,
-   "today": 177,
+   "sold": 40519,
+   "today": 595,
    "target": 64698,
-   "pace": 61998,
+   "pace": 62208,
    "people": [
     {
      "name": "Lucia N.",
-     "all": 17415,
-     "today": 177,
-     "week": 692,
+     "all": 17832,
+     "today": 595,
+     "week": 1109,
      "elsewhere": [
       {
        "team": "Pickleball",
@@ -180,7 +195,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 15500,
+     "byToday": 15552,
      "full": 0,
      "card": "shop",
      "sd": 20,
@@ -188,6 +203,7 @@
      "cur": [
       "gmerch",
       "snack5",
+      "more9",
       "court"
      ]
     },
@@ -204,7 +220,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 15500,
+     "byToday": 15552,
      "full": 0,
      "card": "shop",
      "sd": 14,
@@ -238,7 +254,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 15500,
+     "byToday": 15552,
      "full": 0,
      "card": "shop",
      "sd": 21,
@@ -268,7 +284,7 @@
       }
      ],
      "goal": 16175,
-     "byToday": 15500,
+     "byToday": 15552,
      "full": 0,
      "card": "shop",
      "sd": 17,
@@ -279,10 +295,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 55987,
-   "today": 0,
+   "sold": 56012,
+   "today": 25,
    "target": 77932,
-   "pace": 74680,
+   "pace": 74932,
    "people": [
     {
      "name": "Jalyn B.",
@@ -291,7 +307,7 @@
      "week": 2111,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 8298,
+     "byToday": 8326,
      "full": 0,
      "card": "rb",
      "sd": 16,
@@ -310,15 +326,15 @@
     },
     {
      "name": "Campbell W.",
-     "all": 10084,
-     "today": 0,
-     "week": 383,
+     "all": 10109,
+     "today": 25,
+     "week": 408,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 8298,
+     "byToday": 8326,
      "full": 0,
      "card": "rb",
-     "sd": 19,
+     "sd": 20,
      "cards": 0,
      "cur": [
       "coffee",
@@ -344,7 +360,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8298,
+     "byToday": 8326,
      "full": 0,
      "card": "rb",
      "sd": 15,
@@ -374,7 +390,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8298,
+     "byToday": 8326,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -403,7 +419,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8298,
+     "byToday": 8326,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -431,7 +447,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8298,
+     "byToday": 8326,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -459,7 +475,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8298,
+     "byToday": 8326,
      "full": 0,
      "card": "rb",
      "sd": 14,
@@ -480,7 +496,7 @@
      "week": 0,
      "elsewhere": [],
      "goal": 8659,
-     "byToday": 8298,
+     "byToday": 8326,
      "full": 0,
      "card": "rb",
      "sd": 11,
@@ -508,7 +524,7 @@
       }
      ],
      "goal": 8659,
-     "byToday": 8298,
+     "byToday": 8326,
      "full": 0,
      "card": "rb",
      "sd": 9,
@@ -531,7 +547,7 @@
    "sold": 2590,
    "today": 0,
    "target": 4411,
-   "pace": 4227,
+   "pace": 4241,
    "people": []
   }
  ]

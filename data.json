@@ -2,9 +2,9 @@
  "day": "2026-12-30",
  "month": "December 2026",
  "goal": 147041,
- "sold": 97940,
+ "sold": 97976,
  "pace": 140382,
- "today": 5706,
+ "today": 5742,
  "todayGoal": 3112,
  "todayLY": 4596,
  "lyDate": "2025-12-31",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2026-12-31T03:35:19.000Z",
+ "asOf": "2026-12-31T04:05:33.000Z",
  "todayPeople": [
   {
    "name": "Sara W.",
@@ -159,7 +159,7 @@
   {
    "name": "Jalyn B.",
    "team": "Range & Bar",
-   "today": 1281,
+   "today": 1317,
    "card": "rb",
    "got": [
     "coffee",
@@ -353,16 +353,16 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 55426,
-   "today": 2888,
+   "sold": 55462,
+   "today": 2924,
    "target": 77932,
    "pace": 74403,
    "people": [
     {
      "name": "Jalyn B.",
-     "all": 14297,
-     "today": 1281,
-     "week": 1550,
+     "all": 14333,
+     "today": 1317,
+     "week": 1586,
      "elsewhere": [],
      "goal": 8659,
      "byToday": 8267,

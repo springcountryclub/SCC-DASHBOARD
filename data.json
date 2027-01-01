@@ -2,9 +2,9 @@
  "day": "2027-01-01",
  "month": "January 2027",
  "goal": 129892,
- "sold": 1096,
- "pace": 1875,
- "today": 1096,
+ "sold": 1166,
+ "pace": 2059,
+ "today": 1166,
  "todayGoal": 5148,
  "todayLY": 3837,
  "lyDate": "2026-01-01",
@@ -137,12 +137,12 @@
    ]
   ]
  },
- "asOf": "2027-01-01T18:06:16.000Z",
+ "asOf": "2027-01-01T18:36:19.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
    "team": "Pro Shop",
-   "today": 989,
+   "today": 1059,
    "card": "shop",
    "got": [
     "gmerch",
@@ -151,7 +151,7 @@
    ],
    "cards": 0,
    "prog": {
-    "nabev10": 2,
+    "nabev10": 3,
     "snack5": 2
    }
   },
@@ -190,19 +190,19 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 989,
-   "today": 989,
+   "sold": 1059,
+   "today": 1059,
    "target": 57152,
-   "pace": 825,
+   "pace": 906,
    "people": [
     {
      "name": "Lucia N.",
-     "all": 989,
-     "today": 989,
-     "week": 989,
+     "all": 1059,
+     "today": 1059,
+     "week": 1059,
      "elsewhere": [],
      "goal": 57152,
-     "byToday": 825,
+     "byToday": 906,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -220,7 +220,7 @@
    "sold": 107,
    "today": 107,
    "target": 68843,
-   "pace": 994,
+   "pace": 1091,
    "people": [
     {
      "name": "Campbell W.",
@@ -229,7 +229,7 @@
      "week": 97,
      "elsewhere": [],
      "goal": 34422,
-     "byToday": 497,
+     "byToday": 546,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -246,7 +246,7 @@
      "week": 10,
      "elsewhere": [],
      "goal": 34422,
-     "byToday": 497,
+     "byToday": 546,
      "full": 0,
      "card": "rb",
      "sd": 1,

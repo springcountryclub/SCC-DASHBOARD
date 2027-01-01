@@ -2,9 +2,9 @@
  "day": "2027-01-01",
  "month": "January 2027",
  "goal": 129892,
- "sold": 3185,
- "pace": 3530,
- "today": 3185,
+ "sold": 3620,
+ "pace": 3714,
+ "today": 3620,
  "todayGoal": 5148,
  "todayLY": 3837,
  "lyDate": "2026-01-01",
@@ -137,12 +137,12 @@
    ]
   ]
  },
- "asOf": "2027-01-01T22:36:38.000Z",
+ "asOf": "2027-01-01T23:06:41.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
    "team": "Pro Shop",
-   "today": 2126,
+   "today": 2178,
    "card": "shop",
    "got": [
     "gmerch",
@@ -161,18 +161,19 @@
   {
    "name": "Campbell W.",
    "team": "Range & Bar",
-   "today": 554,
+   "today": 830,
    "card": "rb",
    "got": [
     "bucket",
+    "liquor3",
     "breakfast",
     "lunch3",
     "apps"
    ],
    "cards": 0,
    "prog": {
-    "nabev15": 7,
-    "liquor3": 0,
+    "nabev15": 12,
+    "liquor3": 3,
     "lunch3": 3,
     "dinner2": 1
    }
@@ -180,7 +181,7 @@
   {
    "name": "William T.",
    "team": "Range & Bar",
-   "today": 343,
+   "today": 450,
    "card": "rb",
    "got": [
     "bucket",
@@ -190,7 +191,7 @@
    ],
    "cards": 0,
    "prog": {
-    "nabev15": 3,
+    "nabev15": 7,
     "liquor3": 3,
     "lunch3": 1,
     "dinner2": 2
@@ -231,19 +232,19 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 2126,
-   "today": 2126,
+   "sold": 2178,
+   "today": 2178,
    "target": 57152,
-   "pace": 1553,
+   "pace": 1634,
    "people": [
     {
      "name": "Lucia N.",
-     "all": 2126,
-     "today": 2126,
-     "week": 2126,
+     "all": 2178,
+     "today": 2178,
+     "week": 2178,
      "elsewhere": [],
      "goal": 57152,
-     "byToday": 1553,
+     "byToday": 1634,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -261,25 +262,26 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 1059,
-   "today": 1059,
+   "sold": 1442,
+   "today": 1442,
    "target": 68843,
-   "pace": 1871,
+   "pace": 1968,
    "people": [
     {
      "name": "Campbell W.",
-     "all": 554,
-     "today": 554,
-     "week": 554,
+     "all": 830,
+     "today": 830,
+     "week": 830,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 468,
+     "byToday": 492,
      "full": 0,
      "card": "rb",
      "sd": 1,
      "cards": 0,
      "cur": [
       "bucket",
+      "liquor3",
       "breakfast",
       "lunch3",
       "apps"
@@ -287,12 +289,12 @@
     },
     {
      "name": "William T.",
-     "all": 343,
-     "today": 343,
-     "week": 343,
+     "all": 450,
+     "today": 450,
+     "week": 450,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 468,
+     "byToday": 492,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -311,7 +313,7 @@
      "week": 152,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 468,
+     "byToday": 492,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -328,7 +330,7 @@
      "week": 10,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 468,
+     "byToday": 492,
      "full": 0,
      "card": "rb",
      "sd": 1,

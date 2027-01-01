@@ -2,9 +2,9 @@
  "day": "2027-01-01",
  "month": "January 2027",
  "goal": 129892,
- "sold": 1317,
- "pace": 2243,
- "today": 1317,
+ "sold": 1332,
+ "pace": 2427,
+ "today": 1332,
  "todayGoal": 5148,
  "todayLY": 3837,
  "lyDate": "2026-01-01",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2027-01-01T19:06:21.000Z",
+ "asOf": "2027-01-01T19:36:24.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
@@ -159,7 +159,7 @@
   {
    "name": "Campbell W.",
    "team": "Range & Bar",
-   "today": 122,
+   "today": 137,
    "card": "rb",
    "got": [
     "bucket",
@@ -170,7 +170,7 @@
     "nabev15": 4,
     "liquor3": 0,
     "lunch3": 0,
-    "dinner2": 0
+    "dinner2": 1
    }
   },
   {
@@ -194,7 +194,7 @@
    "sold": 1185,
    "today": 1185,
    "target": 57152,
-   "pace": 987,
+   "pace": 1068,
    "people": [
     {
      "name": "Lucia N.",
@@ -203,7 +203,7 @@
      "week": 1185,
      "elsewhere": [],
      "goal": 57152,
-     "byToday": 987,
+     "byToday": 1068,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -219,19 +219,19 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 132,
-   "today": 132,
+   "sold": 147,
+   "today": 147,
    "target": 68843,
-   "pace": 1189,
+   "pace": 1286,
    "people": [
     {
      "name": "Campbell W.",
-     "all": 122,
-     "today": 122,
-     "week": 122,
+     "all": 137,
+     "today": 137,
+     "week": 137,
      "elsewhere": [],
      "goal": 34422,
-     "byToday": 594,
+     "byToday": 643,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -248,7 +248,7 @@
      "week": 10,
      "elsewhere": [],
      "goal": 34422,
-     "byToday": 594,
+     "byToday": 643,
      "full": 0,
      "card": "rb",
      "sd": 1,

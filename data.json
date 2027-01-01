@@ -2,9 +2,9 @@
  "day": "2027-01-01",
  "month": "January 2027",
  "goal": 129892,
- "sold": 1785,
- "pace": 2795,
- "today": 1785,
+ "sold": 2370,
+ "pace": 2978,
+ "today": 2370,
  "todayGoal": 5148,
  "todayLY": 3837,
  "lyDate": "2026-01-01",
@@ -137,29 +137,31 @@
    ]
   ]
  },
- "asOf": "2027-01-01T20:36:30.000Z",
+ "asOf": "2027-01-01T21:06:33.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
    "team": "Pro Shop",
-   "today": 1443,
+   "today": 1764,
    "card": "shop",
    "got": [
     "gmerch",
     "dmerch",
     "liquor",
+    "bucket",
+    "nabev10",
     "more9"
    ],
    "cards": 0,
    "prog": {
-    "nabev10": 9,
+    "nabev10": 10,
     "snack5": 3
    }
   },
   {
    "name": "Campbell W.",
    "team": "Range & Bar",
-   "today": 332,
+   "today": 456,
    "card": "rb",
    "got": [
     "bucket",
@@ -173,6 +175,36 @@
     "liquor3": 0,
     "lunch3": 3,
     "dinner2": 1
+   }
+  },
+  {
+   "name": "William T.",
+   "team": "Range & Bar",
+   "today": 106,
+   "card": "rb",
+   "got": [
+    "liquor3"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 0,
+    "liquor3": 3,
+    "lunch3": 1,
+    "dinner2": 1
+   }
+  },
+  {
+   "name": "Khrystin R.",
+   "team": "Range & Bar",
+   "today": 34,
+   "card": "rb",
+   "got": [],
+   "cards": 0,
+   "prog": {
+    "nabev15": 2,
+    "liquor3": 0,
+    "lunch3": 0,
+    "dinner2": 0
    }
   },
   {
@@ -193,19 +225,19 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 1443,
-   "today": 1443,
+   "sold": 1764,
+   "today": 1764,
    "target": 57152,
-   "pace": 1230,
+   "pace": 1311,
    "people": [
     {
      "name": "Lucia N.",
-     "all": 1443,
-     "today": 1443,
-     "week": 1443,
+     "all": 1764,
+     "today": 1764,
+     "week": 1764,
      "elsewhere": [],
      "goal": 57152,
-     "byToday": 1230,
+     "byToday": 1311,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -214,6 +246,8 @@
       "gmerch",
       "dmerch",
       "liquor",
+      "bucket",
+      "nabev10",
       "more9"
      ]
     }
@@ -221,19 +255,19 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 342,
-   "today": 342,
+   "sold": 606,
+   "today": 606,
    "target": 68843,
-   "pace": 1481,
+   "pace": 1579,
    "people": [
     {
      "name": "Campbell W.",
-     "all": 332,
-     "today": 332,
-     "week": 332,
+     "all": 456,
+     "today": 456,
+     "week": 456,
      "elsewhere": [],
-     "goal": 34422,
-     "byToday": 741,
+     "goal": 17211,
+     "byToday": 395,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -246,13 +280,43 @@
      ]
     },
     {
+     "name": "William T.",
+     "all": 106,
+     "today": 106,
+     "week": 106,
+     "elsewhere": [],
+     "goal": 17211,
+     "byToday": 395,
+     "full": 0,
+     "card": "rb",
+     "sd": 1,
+     "cards": 0,
+     "cur": [
+      "liquor3"
+     ]
+    },
+    {
+     "name": "Khrystin R.",
+     "all": 34,
+     "today": 34,
+     "week": 34,
+     "elsewhere": [],
+     "goal": 17211,
+     "byToday": 395,
+     "full": 0,
+     "card": "rb",
+     "sd": 1,
+     "cards": 0,
+     "cur": []
+    },
+    {
      "name": "Ariana H.",
      "all": 10,
      "today": 10,
      "week": 10,
      "elsewhere": [],
-     "goal": 34422,
-     "byToday": 741,
+     "goal": 17211,
+     "byToday": 395,
      "full": 0,
      "card": "rb",
      "sd": 1,

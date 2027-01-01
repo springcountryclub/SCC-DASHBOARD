@@ -2,9 +2,9 @@
  "day": "2027-01-01",
  "month": "January 2027",
  "goal": 129892,
- "sold": 1166,
- "pace": 2059,
- "today": 1166,
+ "sold": 1317,
+ "pace": 2243,
+ "today": 1317,
  "todayGoal": 5148,
  "todayLY": 3837,
  "lyDate": "2026-01-01",
@@ -137,28 +137,29 @@
    ]
   ]
  },
- "asOf": "2027-01-01T18:36:19.000Z",
+ "asOf": "2027-01-01T19:06:21.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
    "team": "Pro Shop",
-   "today": 1059,
+   "today": 1185,
    "card": "shop",
    "got": [
     "gmerch",
     "dmerch",
+    "liquor",
     "more9"
    ],
    "cards": 0,
    "prog": {
-    "nabev10": 3,
+    "nabev10": 7,
     "snack5": 2
    }
   },
   {
    "name": "Campbell W.",
    "team": "Range & Bar",
-   "today": 97,
+   "today": 122,
    "card": "rb",
    "got": [
     "bucket",
@@ -190,19 +191,19 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 1059,
-   "today": 1059,
+   "sold": 1185,
+   "today": 1185,
    "target": 57152,
-   "pace": 906,
+   "pace": 987,
    "people": [
     {
      "name": "Lucia N.",
-     "all": 1059,
-     "today": 1059,
-     "week": 1059,
+     "all": 1185,
+     "today": 1185,
+     "week": 1185,
      "elsewhere": [],
      "goal": 57152,
-     "byToday": 906,
+     "byToday": 987,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -210,6 +211,7 @@
      "cur": [
       "gmerch",
       "dmerch",
+      "liquor",
       "more9"
      ]
     }
@@ -217,19 +219,19 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 107,
-   "today": 107,
+   "sold": 132,
+   "today": 132,
    "target": 68843,
-   "pace": 1091,
+   "pace": 1189,
    "people": [
     {
      "name": "Campbell W.",
-     "all": 97,
-     "today": 97,
-     "week": 97,
+     "all": 122,
+     "today": 122,
+     "week": 122,
      "elsewhere": [],
      "goal": 34422,
-     "byToday": 546,
+     "byToday": 594,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -246,7 +248,7 @@
      "week": 10,
      "elsewhere": [],
      "goal": 34422,
-     "byToday": 546,
+     "byToday": 594,
      "full": 0,
      "card": "rb",
      "sd": 1,

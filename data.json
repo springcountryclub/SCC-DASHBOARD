@@ -2,9 +2,9 @@
  "day": "2027-01-01",
  "month": "January 2027",
  "goal": 129892,
- "sold": 1332,
- "pace": 2427,
- "today": 1332,
+ "sold": 1542,
+ "pace": 2611,
+ "today": 1542,
  "todayGoal": 5148,
  "todayLY": 3837,
  "lyDate": "2026-01-01",
@@ -137,12 +137,12 @@
    ]
   ]
  },
- "asOf": "2027-01-01T19:36:24.000Z",
+ "asOf": "2027-01-01T20:06:26.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
    "team": "Pro Shop",
-   "today": 1185,
+   "today": 1323,
    "card": "shop",
    "got": [
     "gmerch",
@@ -152,14 +152,14 @@
    ],
    "cards": 0,
    "prog": {
-    "nabev10": 7,
-    "snack5": 2
+    "nabev10": 9,
+    "snack5": 3
    }
   },
   {
    "name": "Campbell W.",
    "team": "Range & Bar",
-   "today": 137,
+   "today": 209,
    "card": "rb",
    "got": [
     "bucket",
@@ -167,9 +167,9 @@
    ],
    "cards": 0,
    "prog": {
-    "nabev15": 4,
+    "nabev15": 6,
     "liquor3": 0,
-    "lunch3": 0,
+    "lunch3": 2,
     "dinner2": 1
    }
   },
@@ -191,19 +191,19 @@
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 1185,
-   "today": 1185,
+   "sold": 1323,
+   "today": 1323,
    "target": 57152,
-   "pace": 1068,
+   "pace": 1149,
    "people": [
     {
      "name": "Lucia N.",
-     "all": 1185,
-     "today": 1185,
-     "week": 1185,
+     "all": 1323,
+     "today": 1323,
+     "week": 1323,
      "elsewhere": [],
      "goal": 57152,
-     "byToday": 1068,
+     "byToday": 1149,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -219,19 +219,19 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 147,
-   "today": 147,
+   "sold": 219,
+   "today": 219,
    "target": 68843,
-   "pace": 1286,
+   "pace": 1384,
    "people": [
     {
      "name": "Campbell W.",
-     "all": 137,
-     "today": 137,
-     "week": 137,
+     "all": 209,
+     "today": 209,
+     "week": 209,
      "elsewhere": [],
      "goal": 34422,
-     "byToday": 643,
+     "byToday": 692,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -248,7 +248,7 @@
      "week": 10,
      "elsewhere": [],
      "goal": 34422,
-     "byToday": 643,
+     "byToday": 692,
      "full": 0,
      "card": "rb",
      "sd": 1,

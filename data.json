@@ -2,9 +2,9 @@
  "day": "2027-01-01",
  "month": "January 2027",
  "goal": 129892,
- "sold": 3774,
- "pace": 4082,
- "today": 3774,
+ "sold": 3945,
+ "pace": 4265,
+ "today": 3945,
  "todayGoal": 5148,
  "todayLY": 3837,
  "lyDate": "2026-01-01",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2027-01-02T00:06:47.000Z",
+ "asOf": "2027-01-02T00:36:51.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
@@ -181,20 +181,21 @@
   {
    "name": "William T.",
    "team": "Range & Bar",
-   "today": 562,
+   "today": 733,
    "card": "rb",
    "got": [
     "bucket",
     "liquor3",
     "breakfast",
+    "lunch3",
     "dinner2",
     "apps"
    ],
    "cards": 0,
    "prog": {
-    "nabev15": 10,
+    "nabev15": 14,
     "liquor3": 3,
-    "lunch3": 2,
+    "lunch3": 3,
     "dinner2": 2
    }
   },
@@ -236,7 +237,7 @@
    "sold": 2178,
    "today": 2178,
    "target": 57152,
-   "pace": 1796,
+   "pace": 1877,
    "people": [
     {
      "name": "Lucia N.",
@@ -245,7 +246,7 @@
      "week": 2178,
      "elsewhere": [],
      "goal": 57152,
-     "byToday": 1796,
+     "byToday": 1877,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -263,10 +264,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 1596,
-   "today": 1596,
+   "sold": 1767,
+   "today": 1767,
    "target": 68843,
-   "pace": 2163,
+   "pace": 2261,
    "people": [
     {
      "name": "Campbell W.",
@@ -275,7 +276,7 @@
      "week": 872,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 541,
+     "byToday": 565,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -290,12 +291,12 @@
     },
     {
      "name": "William T.",
-     "all": 562,
-     "today": 562,
-     "week": 562,
+     "all": 733,
+     "today": 733,
+     "week": 733,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 541,
+     "byToday": 565,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -304,6 +305,7 @@
       "bucket",
       "liquor3",
       "breakfast",
+      "lunch3",
       "dinner2",
       "apps"
      ]
@@ -315,7 +317,7 @@
      "week": 152,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 541,
+     "byToday": 565,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -332,7 +334,7 @@
      "week": 10,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 541,
+     "byToday": 565,
      "full": 0,
      "card": "rb",
      "sd": 1,

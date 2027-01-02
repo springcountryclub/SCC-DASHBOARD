@@ -3,7 +3,7 @@
  "month": "January 2027",
  "goal": 129892,
  "sold": 3987,
- "pace": 4449,
+ "pace": 4633,
  "today": 3987,
  "todayGoal": 5148,
  "todayLY": 3837,
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2027-01-02T01:06:54.000Z",
+ "asOf": "2027-01-02T01:36:57.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
@@ -238,7 +238,7 @@
    "sold": 2178,
    "today": 2178,
    "target": 57152,
-   "pace": 1958,
+   "pace": 2039,
    "people": [
     {
      "name": "Lucia N.",
@@ -247,7 +247,7 @@
      "week": 2178,
      "elsewhere": [],
      "goal": 57152,
-     "byToday": 1958,
+     "byToday": 2039,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -268,7 +268,7 @@
    "sold": 1809,
    "today": 1809,
    "target": 68843,
-   "pace": 2358,
+   "pace": 2456,
    "people": [
     {
      "name": "Campbell W.",
@@ -277,7 +277,7 @@
      "week": 872,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 590,
+     "byToday": 614,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -297,7 +297,7 @@
      "week": 775,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 590,
+     "byToday": 614,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -319,7 +319,7 @@
      "week": 152,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 590,
+     "byToday": 614,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -336,7 +336,7 @@
      "week": 10,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 590,
+     "byToday": 614,
      "full": 0,
      "card": "rb",
      "sd": 1,

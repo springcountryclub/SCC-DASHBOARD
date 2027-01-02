@@ -2,9 +2,9 @@
  "day": "2027-01-02",
  "month": "January 2027",
  "goal": 129892,
- "sold": 4521,
- "pace": 6134,
- "today": 0,
+ "sold": 5198,
+ "pace": 6329,
+ "today": 677,
  "todayGoal": 6320,
  "todayLY": 7436,
  "lyDate": "2026-01-03",
@@ -137,27 +137,75 @@
    ]
   ]
  },
- "asOf": "2027-01-02T04:07:16.000Z",
- "todayPeople": [],
+ "asOf": "2027-01-02T15:37:38.000Z",
+ "todayPeople": [
+  {
+   "name": "Lucia N.",
+   "team": "Pro Shop",
+   "today": 629,
+   "card": "shop",
+   "got": [
+    "bucket",
+    "more9"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev10": 1,
+    "snack5": 0
+   }
+  },
+  {
+   "name": "Campbell W.",
+   "team": "Range & Bar",
+   "today": 44,
+   "card": "rb",
+   "got": [
+    "coffee"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 0,
+    "liquor3": 0,
+    "lunch3": 0,
+    "dinner2": 0
+   }
+  },
+  {
+   "name": "Jalyn B.",
+   "team": "Range & Bar",
+   "today": 5,
+   "card": "rb",
+   "got": [
+    "coffee"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 0,
+    "liquor3": 0,
+    "lunch3": 0,
+    "dinner2": 0
+   }
+  }
+ ],
  "teams": [
   {
    "name": "Pro Shop",
-   "sold": 2178,
-   "today": 0,
+   "sold": 2807,
+   "today": 629,
    "target": 57152,
-   "pace": 2699,
+   "pace": 2785,
    "people": [
     {
      "name": "Lucia N.",
-     "all": 2178,
-     "today": 0,
-     "week": 2178,
+     "all": 2807,
+     "today": 629,
+     "week": 2807,
      "elsewhere": [],
      "goal": 57152,
-     "byToday": 2699,
+     "byToday": 2785,
      "full": 0,
      "card": "shop",
-     "sd": 1,
+     "sd": 2,
      "cards": 0,
      "cur": [
       "gmerch",
@@ -172,10 +220,10 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 2343,
-   "today": 0,
+   "sold": 2391,
+   "today": 49,
    "target": 68843,
-   "pace": 3251,
+   "pace": 3354,
    "people": [
     {
      "name": "William T.",
@@ -183,8 +231,8 @@
      "today": 0,
      "week": 1309,
      "elsewhere": [],
-     "goal": 17211,
-     "byToday": 813,
+     "goal": 13769,
+     "byToday": 671,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -202,17 +250,18 @@
     },
     {
      "name": "Campbell W.",
-     "all": 872,
-     "today": 0,
-     "week": 872,
+     "all": 916,
+     "today": 44,
+     "week": 916,
      "elsewhere": [],
-     "goal": 17211,
-     "byToday": 813,
+     "goal": 13769,
+     "byToday": 671,
      "full": 0,
      "card": "rb",
-     "sd": 1,
+     "sd": 2,
      "cards": 0,
      "cur": [
+      "coffee",
       "bucket",
       "liquor3",
       "breakfast",
@@ -226,8 +275,8 @@
      "today": 0,
      "week": 152,
      "elsewhere": [],
-     "goal": 17211,
-     "byToday": 813,
+     "goal": 13769,
+     "byToday": 671,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -243,13 +292,29 @@
      "today": 0,
      "week": 10,
      "elsewhere": [],
-     "goal": 17211,
-     "byToday": 813,
+     "goal": 13769,
+     "byToday": 671,
      "full": 0,
      "card": "rb",
      "sd": 1,
      "cards": 0,
      "cur": []
+    },
+    {
+     "name": "Jalyn B.",
+     "all": 5,
+     "today": 5,
+     "week": 5,
+     "elsewhere": [],
+     "goal": 13769,
+     "byToday": 671,
+     "full": 0,
+     "card": "rb",
+     "sd": 1,
+     "cards": 0,
+     "cur": [
+      "coffee"
+     ]
     }
    ]
   }

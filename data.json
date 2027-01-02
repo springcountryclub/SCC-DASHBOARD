@@ -2,9 +2,9 @@
  "day": "2027-01-01",
  "month": "January 2027",
  "goal": 129892,
- "sold": 3987,
- "pace": 4633,
- "today": 3987,
+ "sold": 4228,
+ "pace": 4823,
+ "today": 4228,
  "todayGoal": 5148,
  "todayLY": 3837,
  "lyDate": "2026-01-01",
@@ -137,7 +137,7 @@
    ]
   ]
  },
- "asOf": "2027-01-02T01:36:57.000Z",
+ "asOf": "2027-01-02T02:07:00.000Z",
  "todayPeople": [
   {
    "name": "Lucia N.",
@@ -159,6 +159,28 @@
    }
   },
   {
+   "name": "William T.",
+   "team": "Range & Bar",
+   "today": 1016,
+   "card": "rb",
+   "got": [
+    "nabev15",
+    "bucket",
+    "liquor3",
+    "breakfast",
+    "lunch3",
+    "dinner2",
+    "apps"
+   ],
+   "cards": 0,
+   "prog": {
+    "nabev15": 15,
+    "liquor3": 3,
+    "lunch3": 3,
+    "dinner2": 2
+   }
+  },
+  {
    "name": "Campbell W.",
    "team": "Range & Bar",
    "today": 872,
@@ -176,28 +198,6 @@
     "liquor3": 3,
     "lunch3": 3,
     "dinner2": 1
-   }
-  },
-  {
-   "name": "William T.",
-   "team": "Range & Bar",
-   "today": 775,
-   "card": "rb",
-   "got": [
-    "nabev15",
-    "bucket",
-    "liquor3",
-    "breakfast",
-    "lunch3",
-    "dinner2",
-    "apps"
-   ],
-   "cards": 0,
-   "prog": {
-    "nabev15": 15,
-    "liquor3": 3,
-    "lunch3": 3,
-    "dinner2": 2
    }
   },
   {
@@ -238,7 +238,7 @@
    "sold": 2178,
    "today": 2178,
    "target": 57152,
-   "pace": 2039,
+   "pace": 2122,
    "people": [
     {
      "name": "Lucia N.",
@@ -247,7 +247,7 @@
      "week": 2178,
      "elsewhere": [],
      "goal": 57152,
-     "byToday": 2039,
+     "byToday": 2122,
      "full": 0,
      "card": "shop",
      "sd": 1,
@@ -265,39 +265,19 @@
   },
   {
    "name": "Range & Bar",
-   "sold": 1809,
-   "today": 1809,
+   "sold": 2050,
+   "today": 2050,
    "target": 68843,
-   "pace": 2456,
+   "pace": 2556,
    "people": [
     {
-     "name": "Campbell W.",
-     "all": 872,
-     "today": 872,
-     "week": 872,
-     "elsewhere": [],
-     "goal": 17211,
-     "byToday": 614,
-     "full": 0,
-     "card": "rb",
-     "sd": 1,
-     "cards": 0,
-     "cur": [
-      "bucket",
-      "liquor3",
-      "breakfast",
-      "lunch3",
-      "apps"
-     ]
-    },
-    {
      "name": "William T.",
-     "all": 775,
-     "today": 775,
-     "week": 775,
+     "all": 1016,
+     "today": 1016,
+     "week": 1016,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 614,
+     "byToday": 639,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -313,13 +293,33 @@
      ]
     },
     {
+     "name": "Campbell W.",
+     "all": 872,
+     "today": 872,
+     "week": 872,
+     "elsewhere": [],
+     "goal": 17211,
+     "byToday": 639,
+     "full": 0,
+     "card": "rb",
+     "sd": 1,
+     "cards": 0,
+     "cur": [
+      "bucket",
+      "liquor3",
+      "breakfast",
+      "lunch3",
+      "apps"
+     ]
+    },
+    {
      "name": "Khrystin R.",
      "all": 152,
      "today": 152,
      "week": 152,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 614,
+     "byToday": 639,
      "full": 0,
      "card": "rb",
      "sd": 1,
@@ -336,7 +336,7 @@
      "week": 10,
      "elsewhere": [],
      "goal": 17211,
-     "byToday": 614,
+     "byToday": 639,
      "full": 0,
      "card": "rb",
      "sd": 1,
